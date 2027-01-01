@@ -1,0 +1,60 @@
+{
+  "customers": {
+    "known_customers": 5852,
+    "best_tenth_pct": 63,
+    "loyal_customers_pct": 24,
+    "loyal_sales_pct": 69,
+    "lapsing_customers": 289,
+    "lapsing_sales": 920520,
+    "lapsing_days": 323,
+    "one_order_pct": 28,
+    "month_1_pct": 21,
+    "month_12_pct": 18,
+    "median_home": 271,
+    "median_abroad": 393,
+    "difference_low": 89,
+    "difference_high": 162,
+    "chance_higher_pct": 66
+  },
+  "forecast": {
+    "chosen_error": 41866,
+    "chosen_wape_pct": 14.6,
+    "last_week_error": 64916,
+    "better_than_last_week_pct": 36,
+    "regression_error": 40828,
+    "band_pct": 72
+  },
+  "returns": {
+    "returned": 719656,
+    "returned_pct": 3.7,
+    "two_largest_pct": 34,
+    "two_largest": 245653,
+    "within_hour_value_pct": 44,
+    "within_hour_lines_pct": 7,
+    "unmatched_lines_pct": 11,
+    "craft_gross_rank": 6,
+    "craft_net_units": 0,
+    "jar_gross_rank": 8,
+    "jar_net_units": 3539,
+    "january_pct": 13.6,
+    "january_without_pct": 2.4,
+    "manual": 38970
+  },
+  "sales": {
+    "net_first_year": 9188589,
+    "net_second_year": 9351342,
+    "net_change_pct": 1.8,
+    "orders_change_pct": -4.0,
+    "order_value_change_pct": 6.6,
+    "new": 1407779,
+    "lost": -1027055,
+    "both": -559852,
+    "no_id": 340477,
+    "known": -177724,
+    "no_id_first_pct": 11.3,
+    "no_id_second_pct": 14.6,
+    "australia_change": 107630,
+    "australia_largest_pct": 90,
+    "netherlands_largest_pct": 98
+  }
+}

@@ -1,0 +1,4 @@
+class,products,share_of_products_pct,gross_sales,share_of_sales_pct
+A: first 80% of sales,1031,21.8,15762709,80.0
+B: next 15%,1263,26.7,2954212,15.0
+C: last 5%,2430,51.4,984034,5.0

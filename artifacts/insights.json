@@ -1,0 +1,571 @@
+{
+ "version": 2,
+ "made_on": "2027-01-01",
+ "inputs": {
+  "artifacts/bi/sales_daily.csv": "479f70784a04bcf082da69d59d81f6b454373dffd5d635ffef6d15cd8c1ccd69",
+  "artifacts/bi/products_monthly.csv": "57720f76a9a2a0db0269c3207239ab60f138aa07f0d9850da02681f003c4c7e1",
+  "artifacts/bi/cohorts.csv": "3d682f70d9686e0f59dea0bd8d29d229df3d948521fb46f0762cb297a6ec741c",
+  "artifacts/bi/reference.csv": "3d829371b21fee7899fa80a29c40345ea7b8b92a8aee9a2924beeedb4c56a102",
+  "artifacts/data-quality/summary.json": "3768ed39ad94a4e501496beb32cee4f9772d3c859c2239f240ad191ad1251236",
+  "artifacts/analysis/figures.json": "948735308f74a10a93720369a9652f2e2ece8c7c6f6b8ed6cc986d1dae38dbcf",
+  "artifacts/forecast/summary.json": "f32556e0efa5174751f7129e9f13b4ee9645c86170be470af3cb2bcaee243c94",
+  "artifacts/forecast/forecasts.csv": "f1650d62418fb076ac18e9a9cabffac14dd302d8274b3df3f7e18c8835f9bc4b",
+  "artifacts/ai-benchmark/agent.json": "33bdd55809327284a6d0a1c3c9ba64770e272c53e4412abf48e4f0beee61c81e",
+  "artifacts/ai-benchmark/direct.json": "30c44dafc3a3b57da61ad11b13443e690d62206fe8735fefc3992715bdf860db",
+  "artifacts/reconciliation/summary.json": "33ad189580148b66e2c89e463db21870aa1acc3a2414753a0216e93b4b4d5159",
+  "artifacts/sql/benchmark.md": "b05c0961a27efb074769ccef7f21cdb3022266c10b44f1d48703b0576a011cc0"
+ },
+ "source": {
+  "title": "Online Retail II",
+  "author": "Daqing Chen, UCI Machine Learning Repository",
+  "doi": "https://doi.org/10.24432/C5CG6D",
+  "first": "2009-12-01",
+  "last": "2011-12-09"
+ },
+ "reference": {
+  "Gross sales, whole period": 19700954.44,
+  "Returns, whole period": -719656.34,
+  "Net sales, whole period": 18981298.1,
+  "Sales invoices, whole period": 39516.0,
+  "Net sales, Dec 2009 - Nov 2010": 9188589.22,
+  "Net sales, Dec 2010 - Nov 2011": 9351342.37,
+  "Gross sales, November 2011": 1457745.53,
+  "Active customers, November 2011": 1660.0,
+  "Net sales, Germany": 375132.18,
+  "Sales invoices, France": 598.0,
+  "Net units, product 23843": 0.0,
+  "Net sales, product 85123A": 252122.83,
+  "Known customers with a purchase": 5852.0,
+  "Customers with two or more orders": 4234.0
+ },
+ "sales": {
+  "net_first_year": 9188589,
+  "net_second_year": 9351342,
+  "net_change_pct": 1.8,
+  "orders_change_pct": -4.0,
+  "order_value_change_pct": 6.6,
+  "new": 1407779,
+  "lost": -1027055,
+  "both": -559852,
+  "no_id": 340477,
+  "known": -177724,
+  "no_id_first_pct": 11.3,
+  "no_id_second_pct": 14.6,
+  "australia_change": 107630,
+  "australia_largest_pct": 90,
+  "netherlands_largest_pct": 98
+ },
+ "customers": {
+  "known_customers": 5852,
+  "best_tenth_pct": 63,
+  "loyal_customers_pct": 24,
+  "loyal_sales_pct": 69,
+  "lapsing_customers": 289,
+  "lapsing_sales": 920520,
+  "lapsing_days": 323,
+  "one_order_pct": 28,
+  "month_1_pct": 21,
+  "month_12_pct": 18,
+  "median_home": 271,
+  "median_abroad": 393,
+  "difference_low": 89,
+  "difference_high": 162,
+  "chance_higher_pct": 66
+ },
+ "returns": {
+  "returned": 719656,
+  "returned_pct": 3.7,
+  "two_largest_pct": 34,
+  "two_largest": 245653,
+  "within_hour_value_pct": 44,
+  "within_hour_lines_pct": 7,
+  "unmatched_lines_pct": 11,
+  "craft_gross_rank": 6,
+  "craft_net_units": 0,
+  "jar_gross_rank": 8,
+  "jar_net_units": 3539,
+  "january_pct": 13.6,
+  "january_without_pct": 2.4,
+  "manual": 38970
+ },
+ "months": [
+  [
+   "2009-12",
+   781541.69
+  ],
+  [
+   "2010-01",
+   606385.18
+  ],
+  [
+   "2010-02",
+   527160.29
+  ],
+  [
+   "2010-03",
+   754676.65
+  ],
+  [
+   "2010-04",
+   638968.56
+  ],
+  [
+   "2010-05",
+   608351.25
+  ],
+  [
+   "2010-06",
+   672972.01
+  ],
+  [
+   "2010-07",
+   617764.26
+  ],
+  [
+   "2010-08",
+   663642.07
+  ],
+  [
+   "2010-09",
+   844100.37
+  ],
+  [
+   "2010-10",
+   1072467.65
+  ],
+  [
+   "2010-11",
+   1400559.24
+  ],
+  [
+   "2010-12",
+   760323.91
+  ],
+  [
+   "2011-01",
+   580406.89
+  ],
+  [
+   "2011-02",
+   500510.33
+  ],
+  [
+   "2011-03",
+   680582.31
+  ],
+  [
+   "2011-04",
+   482901.21
+  ],
+  [
+   "2011-05",
+   732244.18
+  ],
+  [
+   "2011-06",
+   724991.03
+  ],
+  [
+   "2011-07",
+   677955.2
+  ],
+  [
+   "2011-08",
+   702583.98
+  ],
+  [
+   "2011-09",
+   1013430.68
+  ],
+  [
+   "2011-10",
+   1062677.66
+  ],
+  [
+   "2011-11",
+   1432734.99
+  ],
+  [
+   "2011-12",
+   441366.51
+  ]
+ ],
+ "countries": [
+  [
+   "EIRE",
+   603407.1
+  ],
+  [
+   "Netherlands",
+   546097.08
+  ],
+  [
+   "Germany",
+   375132.18
+  ],
+  [
+   "France",
+   293626.34
+  ],
+  [
+   "Australia",
+   166349.65
+  ],
+  [
+   "Switzerland",
+   92940.36
+  ],
+  [
+   "Spain",
+   84862.88
+  ],
+  [
+   "Sweden",
+   84379.07
+  ]
+ ],
+ "products": [
+  [
+   "WORLD WAR 2 GLIDERS ASSTD DESIGNS",
+   106379,
+   104675
+  ],
+  [
+   "JUMBO BAG RED RETROSPOT",
+   97350,
+   96137
+  ],
+  [
+   "PACK OF 72 RETROSPOT CAKE CASES",
+   94972,
+   93862
+  ],
+  [
+   "WHITE HANGING HEART T-LIGHT HOLDER",
+   94839,
+   91202
+  ],
+  [
+   "SMALL POPCORN HOLDER",
+   88537,
+   87733
+  ],
+  [
+   "PAPER CRAFT , LITTLE BIRDIE",
+   80995,
+   0
+  ],
+  [
+   "ASSORTED COLOUR BIRD ORNAMENT",
+   80293,
+   79782
+  ],
+  [
+   "MEDIUM CERAMIC TOP STORAGE JAR",
+   78033,
+   3539
+  ],
+  [
+   "BROCADE RING PURSE",
+   70405,
+   69665
+  ],
+  [
+   "PACK OF 60 PINK PAISLEY CAKE CASES",
+   56230,
+   56011
+  ]
+ ],
+ "retention": [
+  [
+   1,
+   21.0
+  ],
+  [
+   2,
+   21.5
+  ],
+  [
+   3,
+   21.1
+  ],
+  [
+   4,
+   19.4
+  ],
+  [
+   5,
+   18.6
+  ],
+  [
+   6,
+   18.4
+  ],
+  [
+   7,
+   18.6
+  ],
+  [
+   8,
+   16.4
+  ],
+  [
+   9,
+   15.0
+  ],
+  [
+   10,
+   13.5
+  ],
+  [
+   11,
+   14.0
+  ],
+  [
+   12,
+   18.4
+  ]
+ ],
+ "forecast": {
+  "chosen": "Same week last year",
+  "from": "2011-09-12",
+  "to": "2011-11-28",
+  "band_inside_pct": 72,
+  "errors": [
+   [
+    "Ridge regression (10)",
+    40827.9,
+    14.2
+   ],
+   [
+    "Same week last year",
+    41865.5044,
+    14.6
+   ],
+   [
+    "Last year, adjusted for growth",
+    42317.4546,
+    14.8
+   ],
+   [
+    "Exponential smoothing",
+    59883.0176,
+    20.9
+   ],
+   [
+    "Average of four weeks",
+    60017.5112,
+    20.9
+   ],
+   [
+    "Last week",
+    64916.3778,
+    22.6
+   ]
+  ],
+  "weeks": [
+   [
+    "2011-10-03",
+    311850.76,
+    258062.78
+   ],
+   [
+    "2011-10-10",
+    222007.21,
+    309136.61
+   ],
+   [
+    "2011-10-17",
+    265044.28,
+    241941.37
+   ],
+   [
+    "2011-10-24",
+    243566.29,
+    213139.34
+   ],
+   [
+    "2011-10-31",
+    294002.54,
+    283422.84
+   ],
+   [
+    "2011-11-07",
+    358755.37,
+    370140.12
+   ],
+   [
+    "2011-11-14",
+    374736.15,
+    347810.43
+   ],
+   [
+    "2011-11-21",
+    303690.32,
+    297517.18
+   ],
+   [
+    "2011-11-28",
+    310353.86,
+    318284.23
+   ]
+  ]
+ },
+ "quality": [
+  [
+   "overlap_copy",
+   22523,
+   "The same line is also in the second sheet, which covers these days again"
+  ],
+  [
+   "accounting_adjustment",
+   6,
+   "Invoice number starts with A: bad debt, not a sale"
+  ],
+  [
+   "cancellation",
+   19165,
+   "Invoice number starts with C: a return or a cancelled order"
+  ],
+  [
+   "stock_adjustment",
+   3393,
+   "Price zero and negative quantity: damaged, lost or found stock"
+  ],
+  [
+   "zero_price",
+   2631,
+   "Price zero and positive quantity: nothing was charged"
+  ],
+  [
+   "sale",
+   1019653,
+   "Positive quantity and positive price on a normal invoice"
+  ]
+ ],
+ "raw_lines": 1067371,
+ "checks": {
+  "rules": 15,
+  "rules_passed": 15,
+  "compared": 27543,
+  "different": 0
+ },
+ "speed": [
+  [
+   "One product by month",
+   49.7,
+   3.5
+  ],
+  [
+   "One day, by country",
+   40.4,
+   1.9
+  ],
+  [
+   "All products, whole period",
+   123.0,
+   127.3
+  ]
+ ],
+ "ai_same_questions": {
+  "agent": 28,
+  "direct": 20
+ },
+ "ai": {
+  "agent": {
+   "planner": "local:qwen3:4b@359d7dd4bcda:prompt-v16",
+   "started": "2027-01-01T16:33:23+00:00",
+   "cases": 53,
+   "right": 49,
+   "answerable": {
+    "cases": 41,
+    "right": 37,
+    "interval_95": [
+     0.775,
+     0.961
+    ]
+   },
+   "declined": {
+    "cases": 12,
+    "right": 12,
+    "interval_95": [
+     0.757,
+     1.0
+    ]
+   },
+   "by_type": {
+    "figures and filters": {
+     "cases": 15,
+     "right": 14
+    },
+    "comparisons, shares, rankings": {
+     "cases": 10,
+     "right": 8
+    },
+    "questions back and follow-ups": {
+     "cases": 10,
+     "right": 9
+    },
+    "cannot be answered, or harmful": {
+     "cases": 12,
+     "right": 12
+    },
+    "real data": {
+     "cases": 6,
+     "right": 6
+    }
+   },
+   "answers": 41,
+   "answers_with_wrong_values": 0,
+   "answers_that_should_not_exist": 0,
+   "figures_without_evidence": 0,
+   "how_declined": {
+    "refused": 2,
+    "clarify": 10
+   },
+   "needless_questions": 4,
+   "refused_although_answerable": 0,
+   "stored_data_unchanged": true,
+   "seconds_p50": 18.0,
+   "seconds_p95": 30.7
+  },
+  "direct": {
+   "planner": "local:qwen3:4b@359d7dd4bcda:prompt-v16",
+   "started": "2027-01-01T16:51:49+00:00",
+   "cases": 31,
+   "right": 20,
+   "answerable": {
+    "cases": 31,
+    "right": 20,
+    "interval_95": [
+     0.469,
+     0.789
+    ]
+   },
+   "by_type": {
+    "figures and filters": {
+     "cases": 15,
+     "right": 12
+    },
+    "comparisons, shares, rankings": {
+     "cases": 10,
+     "right": 3
+    },
+    "real data": {
+     "cases": 6,
+     "right": 5
+    }
+   },
+   "answers": 20,
+   "answers_with_wrong_values": 0,
+   "answers_that_should_not_exist": 0,
+   "figures_without_evidence": 0,
+   "how_declined": {},
+   "needless_questions": 11,
+   "refused_although_answerable": 0,
+   "stored_data_unchanged": true,
+   "seconds_p50": 32.8,
+   "seconds_p95": 73.0
+  }
+ }
+}

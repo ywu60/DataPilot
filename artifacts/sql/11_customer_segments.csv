@@ -1,0 +1,7 @@
+segment,customers,share_of_customers_pct,net_sales,share_of_sales_pct,median_days_since_purchase,median_invoices
+Loyal and recent,1380,23.6,11372064,69.3,17.0,11.0
+In between,1184,20.2,2225606,13.6,95.0,4.0
+Lapsed,2056,35.1,1136428,6.9,418.0,1.0
+Loyal but lapsing,289,4.9,920520,5.6,323.0,6.0
+Recent,708,12.1,680458,4.1,24.0,3.0
+"New or one-time, recent",235,4.0,78262,0.5,30.0,1.0

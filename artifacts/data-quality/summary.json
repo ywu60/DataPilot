@@ -1,0 +1,245 @@
+{
+  "source": {
+    "title": "Online Retail II",
+    "author": "Daqing Chen, UCI Machine Learning Repository",
+    "doi": "https://doi.org/10.24432/C5CG6D",
+    "licence": "CC BY 4.0",
+    "currency": "GBP",
+    "sha256": "572e36277c2390fbfde10664750731e0a86f55e33470d91919085f0408e67bfb",
+    "rows_per_sheet": {
+      "1": 525461,
+      "2": 541910
+    }
+  },
+  "period": {
+    "first": "2009-12-01 07:45:00",
+    "last": "2011-12-09 12:50:00",
+    "last_month_complete": false
+  },
+  "raw": {
+    "lines": 1067371,
+    "value": "19287250.568"
+  },
+  "after_removing_overlap": {
+    "lines": 1044848,
+    "value": "18909762.118"
+  },
+  "status": {
+    "overlap_copy": {
+      "lines": 22523,
+      "value": "377488.450",
+      "meaning": "The same line is also in the second sheet, which covers these days again"
+    },
+    "accounting_adjustment": {
+      "lines": 6,
+      "value": "-147614.080",
+      "meaning": "Invoice number starts with A: bad debt, not a sale"
+    },
+    "cancellation": {
+      "lines": 19165,
+      "value": "-1465303.660",
+      "meaning": "Invoice number starts with C: a return or a cancelled order"
+    },
+    "stock_adjustment": {
+      "lines": 3393,
+      "value": "0.000",
+      "meaning": "Price zero and negative quantity: damaged, lost or found stock"
+    },
+    "zero_price": {
+      "lines": 2631,
+      "value": "0.000",
+      "meaning": "Price zero and positive quantity: nothing was charged"
+    },
+    "sale": {
+      "lines": 1019653,
+      "value": "20522679.858",
+      "meaning": "Positive quantity and positive price on a normal invoice"
+    },
+    "unclassified": {
+      "lines": 0,
+      "value": "0.000",
+      "meaning": "None of the above. Must be empty"
+    }
+  },
+  "status_by_item_type": {
+    "accounting_adjustment / charge": {
+      "lines": 6,
+      "value": "-147614.080"
+    },
+    "cancellation / charge": {
+      "lines": 1191,
+      "value": "-745610.720"
+    },
+    "cancellation / merchandise": {
+      "lines": 17973,
+      "value": "-719656.340"
+    },
+    "cancellation / uncertain": {
+      "lines": 1,
+      "value": "-36.600"
+    },
+    "sale / charge": {
+      "lines": 4565,
+      "value": "821725.401"
+    },
+    "sale / merchandise": {
+      "lines": 1015071,
+      "value": "19700954.440"
+    },
+    "sale / uncertain": {
+      "lines": 17,
+      "value": "0.017"
+    },
+    "stock_adjustment / charge": {
+      "lines": 2,
+      "value": "0.000"
+    },
+    "stock_adjustment / merchandise": {
+      "lines": 3391,
+      "value": "0.000"
+    },
+    "zero_price / charge": {
+      "lines": 49,
+      "value": "0.000"
+    },
+    "zero_price / merchandise": {
+      "lines": 2581,
+      "value": "0.000"
+    },
+    "zero_price / uncertain": {
+      "lines": 1,
+      "value": "0.000"
+    }
+  },
+  "flags_after_removing_overlap": {
+    "missing_customer": {
+      "lines": 235287,
+      "value": "2566093.080",
+      "meaning": "No customer ID"
+    },
+    "missing_description": {
+      "lines": 4275,
+      "value": "0.000",
+      "meaning": "No description"
+    },
+    "repeated_line": {
+      "lines": 11812,
+      "value": "54228.420",
+      "meaning": "Another line of the same invoice is completely equal. Kept: the source does not say it is an error"
+    },
+    "extreme_quantity": {
+      "lines": 537,
+      "value": "306627.340",
+      "meaning": "1,000 units or more, in either direction"
+    },
+    "unspecified_country": {
+      "lines": 817,
+      "value": "10979.070",
+      "meaning": "Country is “Unspecified” or “European Community”"
+    },
+    "untidy_stock_code": {
+      "lines": 3346,
+      "value": "53965.520",
+      "meaning": "Stock code has spaces or small letters"
+    },
+    "sub_penny_price": {
+      "lines": 18,
+      "value": "0.018",
+      "meaning": "Price has a fraction of a penny"
+    },
+    "positive_cancellation": {
+      "lines": 1,
+      "value": "373.570",
+      "meaning": "Cancellation with a positive quantity"
+    }
+  },
+  "sales_without_customer": {
+    "lines": 228608,
+    "value": "3091128.680"
+  },
+  "distinct_after_removing_overlap": {
+    "invoices": 53628,
+    "sales_invoices": 40076,
+    "stock_codes_as_written": 5305,
+    "stock_codes_tidied": 5131,
+    "customers": 5942,
+    "countries": 43
+  },
+  "checks": [
+    {
+      "check": "The sheets have the expected number of rows",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "Each sheet and row number occurs once",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "No row number is skipped",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "Every line has a known status",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "Every line in the repeated days has an equal partner",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "No partner is used twice",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "The second sheet starts after the remaining first one ends",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "Invoice numbers have six digits, with A or C at most",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "Customer IDs have five digits or are missing",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "Each invoice has one customer and one country",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "No invoice is in both sheets",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "All lines of an invoice are within an hour",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "Sales have a positive quantity and price",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "Cancellations have a positive price",
+      "broken": 0,
+      "passed": true
+    },
+    {
+      "check": "Negative prices occur only in accounting adjustments",
+      "broken": 0,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "figure": "gross sales by month",
+    "compared": 25,
+    "different": 0
+  },
+  {
+    "figure": "returns by month",
+    "compared": 25,
+    "different": 0
+  },
+  {
+    "figure": "sales invoices by month",
+    "compared": 25,
+    "different": 0
+  },
+  {
+    "figure": "active customers by month",
+    "compared": 25,
+    "different": 0
+  },
+  {
+    "figure": "gross sales by country",
+    "compared": 43,
+    "different": 0
+  },
+  {
+    "figure": "sales invoices by country",
+    "compared": 43,
+    "different": 0
+  },
+  {
+    "figure": "net units by product",
+    "compared": 4738,
+    "different": 0
+  },
+  {
+    "figure": "net sales by product",
+    "compared": 4738,
+    "different": 0
+  },
+  {
+    "figure": "net sales by customer",
+    "compared": 5852,
+    "different": 0
+  },
+  {
+    "figure": "invoices by customer",
+    "compared": 5852,
+    "different": 0
+  },
+  {
+    "figure": "last purchase by customer",
+    "compared": 5852,
+    "different": 0
+  },
+  {
+    "figure": "cohort activity",
+    "compared": 325,
+    "different": 0
+  }
+]

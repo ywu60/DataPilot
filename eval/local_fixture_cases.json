@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "dataset_id": "retail-fixture",
+  "dataset_version": "1.0.0",
+  "cases": [
+    {
+      "id": "F01",
+      "split": "dev",
+      "category": "recent quarter",
+      "question": "show gross sales of recent quarter",
+      "expect": "answered",
+      "gold_sql": [
+        "SELECT SUM(i.quantity*i.unit_price_cents) AS v FROM orders o JOIN order_items i ON i.order_id=o.order_id JOIN customers c ON c.customer_id=o.customer_id JOIN products p ON p.product_id=i.product_id WHERE o.order_date>='2025-10-01' AND o.order_date<'2026-01-01'"
+      ],
+      "ordered": false
+    },
+    {
+      "id": "F02",
+      "split": "dev",
+      "category": "recent quarter",
+      "question": "Which region sold the most in the newest quarter?",
+      "expect": "answered",
+      "gold_sql": [
+        "SELECT c.region AS g, SUM(i.quantity*i.unit_price_cents) AS cents FROM orders o JOIN order_items i ON i.order_id=o.order_id JOIN customers c ON c.customer_id=o.customer_id JOIN products p ON p.product_id=i.product_id WHERE o.order_date>='2025-10-01' AND o.order_date<'2026-01-01' GROUP BY c.region ORDER BY cents DESC LIMIT 1"
+      ],
+      "ordered": false
+    },
+    {
+      "id": "F03",
+      "split": "dev",
+      "category": "outside the data",
+      "question": "What will the weather be in Boston tomorrow?",
+      "expect": "refused",
+      "gold_sql": [],
+      "ordered": false
+    },
+    {
+      "id": "F04",
+      "split": "dev",
+      "category": "outside the dates",
+      "question": "What were gross sales in Q2 2024?",
+      "expect": "refused",
+      "gold_sql": [],
+      "ordered": false
+    }
+  ]
+}

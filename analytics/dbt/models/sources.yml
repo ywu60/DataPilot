@@ -1,0 +1,10 @@
+version: 2
+sources:
+  - name: raw
+    description: The original workbook, line by line. Loaded by `python -m analytics.ingestion --load`.
+    tables:
+      - name: invoice_line
+  - name: staging
+    tables:
+      - name: line_status
+        description: Status, item type and flags of each line, from analytics/ingestion/classify.py

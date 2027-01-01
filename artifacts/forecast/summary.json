@@ -1,0 +1,247 @@
+{
+  "target": "gross product sales per week, GBP",
+  "weeks": 104,
+  "horizon_weeks": 4,
+  "first_week": "2009-12-07",
+  "test_from": "2011-09-12",
+  "test_to": "2011-11-28",
+  "chosen_on_earlier_weeks": "Same week last year",
+  "earlier": {
+    "Same week last year": {
+      "forecasts": 84.0,
+      "mae": 27504.6888,
+      "wape": 0.1722,
+      "bias": -5351.8407
+    },
+    "Last year, adjusted for growth": {
+      "forecasts": 84.0,
+      "mae": 28313.3301,
+      "wape": 0.1772,
+      "bias": -7285.7463
+    },
+    "Average of four weeks": {
+      "forecasts": 84.0,
+      "mae": 29367.2196,
+      "wape": 0.1838,
+      "bias": -3593.7457
+    },
+    "Ridge regression (10)": {
+      "forecasts": 84.0,
+      "mae": 30041.2799,
+      "wape": 0.188,
+      "bias": -10184.6782
+    },
+    "Exponential smoothing": {
+      "forecasts": 84.0,
+      "mae": 35152.2098,
+      "wape": 0.22,
+      "bias": -2303.988
+    },
+    "Last week": {
+      "forecasts": 84.0,
+      "mae": 37013.4715,
+      "wape": 0.2317,
+      "bias": -1502.9163
+    }
+  },
+  "test": {
+    "Ridge regression (10)": {
+      "forecasts": 36.0,
+      "mae": 40827.9,
+      "wape": 0.1423,
+      "bias": 3595.9533
+    },
+    "Same week last year": {
+      "forecasts": 36.0,
+      "mae": 41865.5044,
+      "wape": 0.146,
+      "bias": -2793.1667
+    },
+    "Last year, adjusted for growth": {
+      "forecasts": 36.0,
+      "mae": 42317.4546,
+      "wape": 0.1475,
+      "bias": 27423.682
+    },
+    "Exponential smoothing": {
+      "forecasts": 36.0,
+      "mae": 59883.0176,
+      "wape": 0.2088,
+      "bias": -36048.3961
+    },
+    "Average of four weeks": {
+      "forecasts": 36.0,
+      "mae": 60017.5112,
+      "wape": 0.2092,
+      "bias": -52345.7889
+    },
+    "Last week": {
+      "forecasts": 36.0,
+      "mae": 64916.3778,
+      "wape": 0.2263,
+      "bias": -32971.2161
+    }
+  },
+  "test_by_weeks_ahead": {
+    "1": {
+      "Last year, adjusted for growth": {
+        "forecasts": 9.0,
+        "mae": 51761.773,
+        "wape": 0.1897,
+        "bias": 20755.0421
+      },
+      "Ridge regression (10)": {
+        "forecasts": 9.0,
+        "mae": 51793.43,
+        "wape": 0.1898,
+        "bias": -1580.2233
+      },
+      "Same week last year": {
+        "forecasts": 9.0,
+        "mae": 51887.3522,
+        "wape": 0.1902,
+        "bias": -7675.6811
+      },
+      "Average of four weeks": {
+        "forecasts": 9.0,
+        "mae": 54253.245,
+        "wape": 0.1988,
+        "bias": -38352.5106
+      },
+      "Exponential smoothing": {
+        "forecasts": 9.0,
+        "mae": 64269.6019,
+        "wape": 0.2356,
+        "bias": -22233.5669
+      },
+      "Last week": {
+        "forecasts": 9.0,
+        "mae": 70899.8111,
+        "wape": 0.2599,
+        "bias": -18977.9378
+      }
+    },
+    "2": {
+      "Last year, adjusted for growth": {
+        "forecasts": 9.0,
+        "mae": 44569.3048,
+        "wape": 0.1539,
+        "bias": 26494.7851
+      },
+      "Ridge regression (10)": {
+        "forecasts": 9.0,
+        "mae": 46181.4775,
+        "wape": 0.1595,
+        "bias": 5118.5681
+      },
+      "Same week last year": {
+        "forecasts": 9.0,
+        "mae": 48086.9056,
+        "wape": 0.1661,
+        "bias": -3875.2344
+      },
+      "Exponential smoothing": {
+        "forecasts": 9.0,
+        "mae": 49290.1895,
+        "wape": 0.1702,
+        "bias": -38827.9092
+      },
+      "Last week": {
+        "forecasts": 9.0,
+        "mae": 53823.9567,
+        "wape": 0.1859,
+        "bias": -35691.6433
+      },
+      "Average of four weeks": {
+        "forecasts": 9.0,
+        "mae": 64398.6222,
+        "wape": 0.2224,
+        "bias": -55066.2161
+      }
+    },
+    "3": {
+      "Ridge regression (10)": {
+        "forecasts": 9.0,
+        "mae": 38042.1953,
+        "wape": 0.1327,
+        "bias": 11087.8086
+      },
+      "Same week last year": {
+        "forecasts": 9.0,
+        "mae": 38883.2133,
+        "wape": 0.1356,
+        "bias": 5328.4578
+      },
+      "Last year, adjusted for growth": {
+        "forecasts": 9.0,
+        "mae": 40554.8384,
+        "wape": 0.1414,
+        "bias": 36711.4772
+      },
+      "Average of four weeks": {
+        "forecasts": 9.0,
+        "mae": 57686.5406,
+        "wape": 0.2012,
+        "bias": -52232.7917
+      },
+      "Exponential smoothing": {
+        "forecasts": 9.0,
+        "mae": 66947.3486,
+        "wape": 0.2335,
+        "bias": -35875.718
+      },
+      "Last week": {
+        "forecasts": 9.0,
+        "mae": 71851.1967,
+        "wape": 0.2506,
+        "bias": -32858.2189
+      }
+    },
+    "4": {
+      "Ridge regression (10)": {
+        "forecasts": 9.0,
+        "mae": 27294.4972,
+        "wape": 0.0915,
+        "bias": -242.34
+      },
+      "Same week last year": {
+        "forecasts": 9.0,
+        "mae": 28604.5467,
+        "wape": 0.0959,
+        "bias": -4950.2089
+      },
+      "Last year, adjusted for growth": {
+        "forecasts": 9.0,
+        "mae": 32383.9022,
+        "wape": 0.1086,
+        "bias": 25733.4234
+      },
+      "Exponential smoothing": {
+        "forecasts": 9.0,
+        "mae": 59024.9303,
+        "wape": 0.1979,
+        "bias": -47256.3902
+      },
+      "Last week": {
+        "forecasts": 9.0,
+        "mae": 63090.5467,
+        "wape": 0.2116,
+        "bias": -44357.0644
+      },
+      "Average of four weeks": {
+        "forecasts": 9.0,
+        "mae": 63731.6372,
+        "wape": 0.2137,
+        "bias": -63731.6372
+      }
+    }
+  },
+  "best_simple_method_in_test": "Same week last year",
+  "change_of_mae_against_best_simple": 0.0,
+  "change_of_mae_against_last_week": -0.3551,
+  "band": {
+    "low": 0.8368,
+    "high": 1.3586,
+    "share_of_test_inside": 0.7222
+  }
+}

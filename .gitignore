@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+!.env.example
+api_key.txt
+*.pem
+
+# The local model (about 3 GB) and anything the program writes
+.cache/
+/models/
+runs/
+.datapilot/
+*.sqlite
+*.sqlite3
+*.db
+
+# Python and macOS
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+build/
+dist/
+*.egg-info/
+.DS_Store
+__MACOSX/
+
+# Personal notes
+private/

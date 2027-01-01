@@ -1,0 +1,38 @@
+{
+ "version": 1,
+ "reports": {
+  "retail_report_final.xlsx": {
+   "checked_on": "2027-01-01",
+   "sha256": "2c814aeb47803e4446614f23d7061140b73e8ac07cade6d44d9c154449f976ab",
+   "inputs": {
+    "artifacts/bi/sales_daily.csv": "479f70784a04bcf082da69d59d81f6b454373dffd5d635ffef6d15cd8c1ccd69",
+    "artifacts/bi/customers_monthly.csv": "369c833ebc9e3189eb904e599e35358da82ce9aeb2297247c7ce18894410565b",
+    "artifacts/bi/products_monthly.csv": "57720f76a9a2a0db0269c3207239ab60f138aa07f0d9850da02681f003c4c7e1",
+    "artifacts/bi/customer_groups.csv": "afa564d36f39ca0433deecf711e228ecb9854ca7d8fc7963d71d1f226d319f2a",
+    "artifacts/bi/reference.csv": "3d829371b21fee7899fa80a29c40345ea7b8b92a8aee9a2924beeedb4c56a102"
+   },
+   "pictures": {
+    "excel-pivot-sales.png": "0ce0a3a533843c322a191519f66e3cb78af205d073c564b9d8a08ff10210e5e4",
+    "excel-pivot-customers.png": "f0b6430e6d8e84a3769e3fa2f3c6244b57928fb6c2845b8171242366c63bfa36"
+   }
+  },
+  "DataPilot_Retail_Analytics.twbx": {
+   "checked_on": "2027-01-01",
+   "sha256": "3a352eaad83cee34fbf27acf8b79a9a73b657077063f9b68bf3362fb4917c9e9",
+   "inputs": {
+    "artifacts/bi/sales_daily.csv": "479f70784a04bcf082da69d59d81f6b454373dffd5d635ffef6d15cd8c1ccd69",
+    "artifacts/bi/customers_monthly.csv": "369c833ebc9e3189eb904e599e35358da82ce9aeb2297247c7ce18894410565b",
+    "artifacts/bi/products_monthly.csv": "57720f76a9a2a0db0269c3207239ab60f138aa07f0d9850da02681f003c4c7e1",
+    "artifacts/bi/customer_groups.csv": "afa564d36f39ca0433deecf711e228ecb9854ca7d8fc7963d71d1f226d319f2a",
+    "artifacts/bi/cohorts.csv": "3d682f70d9686e0f59dea0bd8d29d229df3d948521fb46f0762cb297a6ec741c",
+    "artifacts/bi/line_status.csv": "16a82a03c870ee23eaddd0c8a0c0b9031d60bd1fb8a4f2a6a60c6c97380d2bb3",
+    "artifacts/bi/reference.csv": "3d829371b21fee7899fa80a29c40345ea7b8b92a8aee9a2924beeedb4c56a102"
+   },
+   "pictures": {
+    "tableau-overview.png": "d5aaa94623beea4bbb5cfb821f3217e9e1bb1ba2348995df260554d7d6c03090",
+    "tableau-products.png": "936b6f806a5bc411c2e3ddada8b2d5001a4bff10ea5d66a1b4761717ee1019a4",
+    "tableau-customers.png": "15db77121b2b519318e4f5f19ee1c71b56d466d51151f179ef1066436888983d"
+   }
+  }
+ }
+}

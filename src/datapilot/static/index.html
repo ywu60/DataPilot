@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="datapilot-token" content="{{token}}">
+<meta name="datapilot-wait" content="{{wait}}">
+<meta name="datapilot-history" content="{{history}}">
+<title>DataPilot ({{planner}})</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/app.css">
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1>DataPilot</h1>
+    <nav aria-label="Pages"><a href="/" aria-current="page">Ask</a><a href="/insights">Insights</a></nav>
+    <span class="label">{{planner}}</span>
+  </div>
+</header>
+<main>
+  <form id="form">
+    <div id="reader" class="reader">
+    <p id="reader-text"><strong>{{reader}}</strong> {{about}}</p>
+    </div>
+    <label for="question">Ask about sales</label>
+    <textarea id="question" rows="2" maxlength="{{max_chars}}" required autofocus aria-describedby="reader-text"
+      placeholder="Show gross sales by region for Q3 2025."></textarea>
+    <div class="controls">
+      <div class="field">
+        <label for="dataset">Dataset</label>
+        <select id="dataset" aria-describedby="about">{{datasets}}</select>
+      </div>
+      <div class="field">
+        <label for="mode">Analysis style</label>
+        <select id="mode" aria-describedby="style-help">
+          <option value="agent" selected>Agent: several checked steps</option>
+          <option value="direct">Direct: one query</option>
+        </select>
+      </div>
+      <button id="run" type="submit">Run analysis</button>
+    </div>
+    <p id="about" class="muted"><span id="kind"></span> orders from <span id="dates"></span>. You can ask about gross
+      sales, orders, units, customers and average order value.</p>
+    <p id="style-help" class="muted">The analysis style sets how many queries may run. It does not change
+      who reads your question.</p>
+    <div class="examples" role="group" aria-labelledby="examples-title">
+      <span id="examples-title" class="muted">Examples</span>
+      <button type="button" data-question="Show gross sales by region for Q3 2025.">Sales by region</button>
+      <button type="button" data-question="How did gross sales change from Q3 2025 to Q4 2025?">Compare two quarters</button>
+      <button type="button" data-question="What share of gross sales came from each region in Q3 2025?">Share of sales</button>
+      {{examples}}<button type="button" data-question="Gross sales by region excluding online orders in Q3 2025">A question it cannot answer</button>
+      <button type="button" data-question="Show monthly gross sales in 2025">Sales by month</button>
+    </div>
+  </form>
+  <p id="status" role="status"></p>
+  <section id="result" aria-label="Result" tabindex="-1" hidden>
+    <div id="answer"></div>
+    <p id="next" hidden></p>
+    <form id="talk" hidden>
+      <label for="reply" id="reply-label">Your reply</label>
+      <p id="reply-help" class="muted" hidden></p>
+      <div id="choices" role="group" aria-label="Suggested replies"></div>
+      <div class="reply">
+        <input id="reply" type="text" maxlength="{{max_reply}}" autocomplete="off" aria-describedby="left">
+        <button id="send" type="submit">Send reply</button>
+        <button id="reset" type="button">Start new question</button>
+      </div>
+      <p id="left" class="muted"></p>
+    </form>
+    <p id="downloads" hidden>
+      <a id="report" download>Download report (HTML)</a>
+      <a id="trace" download>Download trace (JSON)</a>
+    </p>
+  </section>
+  <details id="history" hidden>
+    <summary>Earlier answers <span id="history-count"></span></summary>
+    <p class="muted">Saved on this computer. An earlier answer shows what was found then.</p>
+    <ul id="history-list"></ul>
+    <button id="history-clear" type="button">Delete all</button>
+  </details>
+  <noscript>This page needs JavaScript. The command line works without it.</noscript>
+</main>
+</body>
+</html>

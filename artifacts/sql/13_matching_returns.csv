@@ -1,0 +1,5 @@
+result,return_lines,share_of_lines_pct,returned_value,median_days,within_an_hour
+1 whole line returned,5579,31.0,540936,8.1,976
+2 part of a line returned,10334,57.5,128956,11.1,241
+3 no fitting sale in the data,1728,9.6,43118,,0
+4 no customer ID,332,1.8,6647,,0

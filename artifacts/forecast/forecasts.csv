@@ -1,0 +1,721 @@
+method,last_known_week,week,weeks_ahead,forecast,actual,part
+Last week,2011-03-21,2011-03-28,1,145204.27,186873.15,earlier
+Last week,2011-03-21,2011-04-04,2,145204.27,123056.49,earlier
+Last week,2011-03-21,2011-04-11,3,145204.27,146227.39,earlier
+Last week,2011-03-21,2011-04-18,4,145204.27,138418.76,earlier
+Average of four weeks,2011-03-21,2011-03-28,1,139033.7,186873.15,earlier
+Average of four weeks,2011-03-21,2011-04-04,2,139033.7,123056.49,earlier
+Average of four weeks,2011-03-21,2011-04-11,3,139033.7,146227.39,earlier
+Average of four weeks,2011-03-21,2011-04-18,4,139033.7,138418.76,earlier
+Same week last year,2011-03-21,2011-03-28,1,156110.22,186873.15,earlier
+Same week last year,2011-03-21,2011-04-04,2,137578.96,123056.49,earlier
+Same week last year,2011-03-21,2011-04-11,3,142416.47,146227.39,earlier
+Same week last year,2011-03-21,2011-04-18,4,165412.07,138418.76,earlier
+"Last year, adjusted for growth",2011-03-21,2011-03-28,1,141469.06,186873.15,earlier
+"Last year, adjusted for growth",2011-03-21,2011-04-04,2,124675.8,123056.49,earlier
+"Last year, adjusted for growth",2011-03-21,2011-04-11,3,129059.61,146227.39,earlier
+"Last year, adjusted for growth",2011-03-21,2011-04-18,4,149898.52,138418.76,earlier
+Exponential smoothing,2011-03-21,2011-03-28,1,145720.53,186873.15,earlier
+Exponential smoothing,2011-03-21,2011-04-04,2,145720.5,123056.49,earlier
+Exponential smoothing,2011-03-21,2011-04-11,3,145720.48,146227.39,earlier
+Exponential smoothing,2011-03-21,2011-04-18,4,145720.45,138418.76,earlier
+Ridge regression (10),2011-03-21,2011-03-28,1,155070.96,186873.15,earlier
+Ridge regression (10),2011-03-21,2011-04-04,2,132231.58,123056.49,earlier
+Ridge regression (10),2011-03-21,2011-04-11,3,128462.88,146227.39,earlier
+Ridge regression (10),2011-03-21,2011-04-18,4,158986.71,138418.76,earlier
+Last week,2011-03-28,2011-04-04,1,186873.15,123056.49,earlier
+Last week,2011-03-28,2011-04-11,2,186873.15,146227.39,earlier
+Last week,2011-03-28,2011-04-18,3,186873.15,138418.76,earlier
+Last week,2011-03-28,2011-04-25,4,186873.15,83492.54,earlier
+Average of four weeks,2011-03-28,2011-04-04,1,153801.4,123056.49,earlier
+Average of four weeks,2011-03-28,2011-04-11,2,153801.4,146227.39,earlier
+Average of four weeks,2011-03-28,2011-04-18,3,153801.4,138418.76,earlier
+Average of four weeks,2011-03-28,2011-04-25,4,153801.4,83492.54,earlier
+Same week last year,2011-03-28,2011-04-04,1,137578.96,123056.49,earlier
+Same week last year,2011-03-28,2011-04-11,2,142416.47,146227.39,earlier
+Same week last year,2011-03-28,2011-04-18,3,165412.07,138418.76,earlier
+Same week last year,2011-03-28,2011-04-25,4,185763.7,83492.54,earlier
+"Last year, adjusted for growth",2011-03-28,2011-04-04,1,128444.05,123056.49,earlier
+"Last year, adjusted for growth",2011-03-28,2011-04-11,2,132960.36,146227.39,earlier
+"Last year, adjusted for growth",2011-03-28,2011-04-18,3,154429.11,138418.76,earlier
+"Last year, adjusted for growth",2011-03-28,2011-04-25,4,173429.44,83492.54,earlier
+Exponential smoothing,2011-03-28,2011-04-04,1,185383.11,123056.49,earlier
+Exponential smoothing,2011-03-28,2011-04-11,2,185466.97,146227.39,earlier
+Exponential smoothing,2011-03-28,2011-04-18,3,185550.42,138418.76,earlier
+Exponential smoothing,2011-03-28,2011-04-25,4,185633.46,83492.54,earlier
+Ridge regression (10),2011-03-28,2011-04-04,1,137054.95,123056.49,earlier
+Ridge regression (10),2011-03-28,2011-04-11,2,141708.74,146227.39,earlier
+Ridge regression (10),2011-03-28,2011-04-18,3,159273.28,138418.76,earlier
+Ridge regression (10),2011-03-28,2011-04-25,4,182405.67,83492.54,earlier
+Last week,2011-04-04,2011-04-11,1,123056.49,146227.39,earlier
+Last week,2011-04-04,2011-04-18,2,123056.49,138418.76,earlier
+Last week,2011-04-04,2011-04-25,3,123056.49,83492.54,earlier
+Last week,2011-04-04,2011-05-02,4,123056.49,137025.92,earlier
+Average of four weeks,2011-04-04,2011-04-11,1,152270.82,146227.39,earlier
+Average of four weeks,2011-04-04,2011-04-18,2,152270.82,138418.76,earlier
+Average of four weeks,2011-04-04,2011-04-25,3,152270.82,83492.54,earlier
+Average of four weeks,2011-04-04,2011-05-02,4,152270.82,137025.92,earlier
+Same week last year,2011-04-04,2011-04-11,1,142416.47,146227.39,earlier
+Same week last year,2011-04-04,2011-04-18,2,165412.07,138418.76,earlier
+Same week last year,2011-04-04,2011-04-25,3,185763.7,83492.54,earlier
+Same week last year,2011-04-04,2011-05-02,4,160480.42,137025.92,earlier
+"Last year, adjusted for growth",2011-04-04,2011-04-11,1,129834.06,146227.39,earlier
+"Last year, adjusted for growth",2011-04-04,2011-04-18,2,150798.02,138418.76,earlier
+"Last year, adjusted for growth",2011-04-04,2011-04-25,3,169351.59,83492.54,earlier
+"Last year, adjusted for growth",2011-04-04,2011-05-02,4,146302.08,137025.92,earlier
+Exponential smoothing,2011-04-04,2011-04-11,1,127271.04,146227.39,earlier
+Exponential smoothing,2011-04-04,2011-04-18,2,126756.65,138418.76,earlier
+Exponential smoothing,2011-04-04,2011-04-25,3,126244.84,83492.54,earlier
+Exponential smoothing,2011-04-04,2011-05-02,4,125735.58,137025.92,earlier
+Ridge regression (10),2011-04-04,2011-04-11,1,142246.03,146227.39,earlier
+Ridge regression (10),2011-04-04,2011-04-18,2,163179.35,138418.76,earlier
+Ridge regression (10),2011-04-04,2011-04-25,3,175586.34,83492.54,earlier
+Ridge regression (10),2011-04-04,2011-05-02,4,156026.23,137025.92,earlier
+Last week,2011-04-11,2011-04-18,1,146227.39,138418.76,earlier
+Last week,2011-04-11,2011-04-25,2,146227.39,83492.54,earlier
+Last week,2011-04-11,2011-05-02,3,146227.39,137025.92,earlier
+Last week,2011-04-11,2011-05-09,4,146227.39,204993.0,earlier
+Average of four weeks,2011-04-11,2011-04-18,1,150340.33,138418.76,earlier
+Average of four weeks,2011-04-11,2011-04-25,2,150340.33,83492.54,earlier
+Average of four weeks,2011-04-11,2011-05-02,3,150340.33,137025.92,earlier
+Average of four weeks,2011-04-11,2011-05-09,4,150340.33,204993.0,earlier
+Same week last year,2011-04-11,2011-04-18,1,165412.07,138418.76,earlier
+Same week last year,2011-04-11,2011-04-25,2,185763.7,83492.54,earlier
+Same week last year,2011-04-11,2011-05-02,3,160480.42,137025.92,earlier
+Same week last year,2011-04-11,2011-05-09,4,168631.54,204993.0,earlier
+"Last year, adjusted for growth",2011-04-11,2011-04-18,1,155060.25,138418.76,earlier
+"Last year, adjusted for growth",2011-04-11,2011-04-25,2,174138.24,83492.54,earlier
+"Last year, adjusted for growth",2011-04-11,2011-05-02,3,150437.23,137025.92,earlier
+"Last year, adjusted for growth",2011-04-11,2011-05-09,4,158078.24,204993.0,earlier
+Exponential smoothing,2011-04-11,2011-04-18,1,144149.38,138418.76,earlier
+Exponential smoothing,2011-04-11,2011-04-25,2,143777.36,83492.54,earlier
+Exponential smoothing,2011-04-11,2011-05-02,3,143407.2,137025.92,earlier
+Exponential smoothing,2011-04-11,2011-05-09,4,143038.88,204993.0,earlier
+Ridge regression (10),2011-04-11,2011-04-18,1,164529.59,138418.76,earlier
+Ridge regression (10),2011-04-11,2011-04-25,2,184448.35,83492.54,earlier
+Ridge regression (10),2011-04-11,2011-05-02,3,154548.46,137025.92,earlier
+Ridge regression (10),2011-04-11,2011-05-09,4,164431.09,204993.0,earlier
+Last week,2011-04-18,2011-04-25,1,138418.76,83492.54,earlier
+Last week,2011-04-18,2011-05-02,2,138418.76,137025.92,earlier
+Last week,2011-04-18,2011-05-09,3,138418.76,204993.0,earlier
+Last week,2011-04-18,2011-05-16,4,138418.76,210786.52,earlier
+Average of four weeks,2011-04-18,2011-04-25,1,148643.95,83492.54,earlier
+Average of four weeks,2011-04-18,2011-05-02,2,148643.95,137025.92,earlier
+Average of four weeks,2011-04-18,2011-05-09,3,148643.95,204993.0,earlier
+Average of four weeks,2011-04-18,2011-05-16,4,148643.95,210786.52,earlier
+Same week last year,2011-04-18,2011-04-25,1,185763.7,83492.54,earlier
+Same week last year,2011-04-18,2011-05-02,2,160480.42,137025.92,earlier
+Same week last year,2011-04-18,2011-05-09,3,168631.54,204993.0,earlier
+Same week last year,2011-04-18,2011-05-16,4,148853.61,210786.52,earlier
+"Last year, adjusted for growth",2011-04-18,2011-04-25,1,172403.88,83492.54,earlier
+"Last year, adjusted for growth",2011-04-18,2011-05-02,2,148938.93,137025.92,earlier
+"Last year, adjusted for growth",2011-04-18,2011-05-09,3,156503.83,204993.0,earlier
+"Last year, adjusted for growth",2011-04-18,2011-05-16,4,138148.3,210786.52,earlier
+Exponential smoothing,2011-04-18,2011-04-25,1,138555.28,83492.54,earlier
+Exponential smoothing,2011-04-18,2011-05-02,2,138147.53,137025.92,earlier
+Exponential smoothing,2011-04-18,2011-05-09,3,137741.82,204993.0,earlier
+Exponential smoothing,2011-04-18,2011-05-16,4,137338.14,210786.52,earlier
+Ridge regression (10),2011-04-18,2011-04-25,1,184098.75,83492.54,earlier
+Ridge regression (10),2011-04-18,2011-05-02,2,157500.67,137025.92,earlier
+Ridge regression (10),2011-04-18,2011-05-09,3,159344.79,204993.0,earlier
+Ridge regression (10),2011-04-18,2011-05-16,4,143298.08,210786.52,earlier
+Last week,2011-04-25,2011-05-02,1,83492.54,137025.92,earlier
+Last week,2011-04-25,2011-05-09,2,83492.54,204993.0,earlier
+Last week,2011-04-25,2011-05-16,3,83492.54,210786.52,earlier
+Last week,2011-04-25,2011-05-23,4,83492.54,159664.11,earlier
+Average of four weeks,2011-04-25,2011-05-02,1,122798.8,137025.92,earlier
+Average of four weeks,2011-04-25,2011-05-09,2,122798.8,204993.0,earlier
+Average of four weeks,2011-04-25,2011-05-16,3,122798.8,210786.52,earlier
+Average of four weeks,2011-04-25,2011-05-23,4,122798.8,159664.11,earlier
+Same week last year,2011-04-25,2011-05-02,1,160480.42,137025.92,earlier
+Same week last year,2011-04-25,2011-05-09,2,168631.54,204993.0,earlier
+Same week last year,2011-04-25,2011-05-16,3,148853.61,210786.52,earlier
+Same week last year,2011-04-25,2011-05-23,4,155362.99,159664.11,earlier
+"Last year, adjusted for growth",2011-04-25,2011-05-02,1,140553.11,137025.92,earlier
+"Last year, adjusted for growth",2011-04-25,2011-05-09,2,147692.08,204993.0,earlier
+"Last year, adjusted for growth",2011-04-25,2011-05-16,3,130370.03,210786.52,earlier
+"Last year, adjusted for growth",2011-04-25,2011-05-23,4,136071.12,159664.11,earlier
+Exponential smoothing,2011-04-25,2011-05-02,1,87744.41,137025.92,earlier
+Exponential smoothing,2011-04-25,2011-05-09,2,86872.23,204993.0,earlier
+Exponential smoothing,2011-04-25,2011-05-16,3,86004.42,210786.52,earlier
+Exponential smoothing,2011-04-25,2011-05-23,4,85140.94,159664.11,earlier
+Ridge regression (10),2011-04-25,2011-05-02,1,153155.6,137025.92,earlier
+Ridge regression (10),2011-04-25,2011-05-09,2,154047.32,204993.0,earlier
+Ridge regression (10),2011-04-25,2011-05-16,3,127010.64,210786.52,earlier
+Ridge regression (10),2011-04-25,2011-05-23,4,142301.12,159664.11,earlier
+Last week,2011-05-02,2011-05-09,1,137025.92,204993.0,earlier
+Last week,2011-05-02,2011-05-16,2,137025.92,210786.52,earlier
+Last week,2011-05-02,2011-05-23,3,137025.92,159664.11,earlier
+Last week,2011-05-02,2011-05-30,4,137025.92,115396.53,earlier
+Average of four weeks,2011-05-02,2011-05-09,1,126291.15,204993.0,earlier
+Average of four weeks,2011-05-02,2011-05-16,2,126291.15,210786.52,earlier
+Average of four weeks,2011-05-02,2011-05-23,3,126291.15,159664.11,earlier
+Average of four weeks,2011-05-02,2011-05-30,4,126291.15,115396.53,earlier
+Same week last year,2011-05-02,2011-05-09,1,168631.54,204993.0,earlier
+Same week last year,2011-05-02,2011-05-16,2,148853.61,210786.52,earlier
+Same week last year,2011-05-02,2011-05-23,3,155362.99,159664.11,earlier
+Same week last year,2011-05-02,2011-05-30,4,107157.43,115396.53,earlier
+"Last year, adjusted for growth",2011-05-02,2011-05-09,1,146193.53,204993.0,earlier
+"Last year, adjusted for growth",2011-05-02,2011-05-16,2,129047.24,210786.52,earlier
+"Last year, adjusted for growth",2011-05-02,2011-05-23,3,134690.49,159664.11,earlier
+"Last year, adjusted for growth",2011-05-02,2011-05-30,4,92899.13,115396.53,earlier
+Exponential smoothing,2011-05-02,2011-05-09,1,130207.61,204993.0,earlier
+Exponential smoothing,2011-05-02,2011-05-16,2,129702.93,210786.52,earlier
+Exponential smoothing,2011-05-02,2011-05-23,3,129200.77,159664.11,earlier
+Exponential smoothing,2011-05-02,2011-05-30,4,128701.12,115396.53,earlier
+Ridge regression (10),2011-05-02,2011-05-09,1,157354.17,204993.0,earlier
+Ridge regression (10),2011-05-02,2011-05-16,2,135146.01,210786.52,earlier
+Ridge regression (10),2011-05-02,2011-05-23,3,135928.61,159664.11,earlier
+Ridge regression (10),2011-05-02,2011-05-30,4,97022.79,115396.53,earlier
+Last week,2011-05-09,2011-05-16,1,204993.0,210786.52,earlier
+Last week,2011-05-09,2011-05-23,2,204993.0,159664.11,earlier
+Last week,2011-05-09,2011-05-30,3,204993.0,115396.53,earlier
+Last week,2011-05-09,2011-06-06,4,204993.0,214793.27,earlier
+Average of four weeks,2011-05-09,2011-05-16,1,140982.56,210786.52,earlier
+Average of four weeks,2011-05-09,2011-05-23,2,140982.56,159664.11,earlier
+Average of four weeks,2011-05-09,2011-05-30,3,140982.56,115396.53,earlier
+Average of four weeks,2011-05-09,2011-06-06,4,140982.56,214793.27,earlier
+Same week last year,2011-05-09,2011-05-16,1,148853.61,210786.52,earlier
+Same week last year,2011-05-09,2011-05-23,2,155362.99,159664.11,earlier
+Same week last year,2011-05-09,2011-05-30,3,107157.43,115396.53,earlier
+Same week last year,2011-05-09,2011-06-06,4,211317.5,214793.27,earlier
+"Last year, adjusted for growth",2011-05-09,2011-05-16,1,134599.65,210786.52,earlier
+"Last year, adjusted for growth",2011-05-09,2011-05-23,2,140485.7,159664.11,earlier
+"Last year, adjusted for growth",2011-05-09,2011-05-30,3,96896.22,115396.53,earlier
+"Last year, adjusted for growth",2011-05-09,2011-06-06,4,191082.1,214793.27,earlier
+Exponential smoothing,2011-05-09,2011-05-16,1,199095.9,210786.52,earlier
+Exponential smoothing,2011-05-09,2011-05-23,2,199230.43,159664.11,earlier
+Exponential smoothing,2011-05-09,2011-05-30,3,199364.29,115396.53,earlier
+Exponential smoothing,2011-05-09,2011-06-06,4,199497.47,214793.27,earlier
+Ridge regression (10),2011-05-09,2011-05-16,1,141306.27,210786.52,earlier
+Ridge regression (10),2011-05-09,2011-05-23,2,145527.25,159664.11,earlier
+Ridge regression (10),2011-05-09,2011-05-30,3,97769.45,115396.53,earlier
+Ridge regression (10),2011-05-09,2011-06-06,4,194834.58,214793.27,earlier
+Last week,2011-05-16,2011-05-23,1,210786.52,159664.11,earlier
+Last week,2011-05-16,2011-05-30,2,210786.52,115396.53,earlier
+Last week,2011-05-16,2011-06-06,3,210786.52,214793.27,earlier
+Last week,2011-05-16,2011-06-13,4,210786.52,186826.56,earlier
+Average of four weeks,2011-05-16,2011-05-23,1,159074.5,159664.11,earlier
+Average of four weeks,2011-05-16,2011-05-30,2,159074.5,115396.53,earlier
+Average of four weeks,2011-05-16,2011-06-06,3,159074.5,214793.27,earlier
+Average of four weeks,2011-05-16,2011-06-13,4,159074.5,186826.56,earlier
+Same week last year,2011-05-16,2011-05-23,1,155362.99,159664.11,earlier
+Same week last year,2011-05-16,2011-05-30,2,107157.43,115396.53,earlier
+Same week last year,2011-05-16,2011-06-06,3,211317.5,214793.27,earlier
+Same week last year,2011-05-16,2011-06-13,4,136367.72,186826.56,earlier
+"Last year, adjusted for growth",2011-05-16,2011-05-23,1,151142.21,159664.11,earlier
+"Last year, adjusted for growth",2011-05-16,2011-05-30,2,104246.26,115396.53,earlier
+"Last year, adjusted for growth",2011-05-16,2011-06-06,3,205576.59,214793.27,earlier
+"Last year, adjusted for growth",2011-05-16,2011-06-13,4,132662.99,186826.56,earlier
+Exponential smoothing,2011-05-16,2011-05-23,1,210281.41,159664.11,earlier
+Exponential smoothing,2011-05-16,2011-05-30,2,210527.23,115396.53,earlier
+Exponential smoothing,2011-05-16,2011-06-06,3,210771.82,214793.27,earlier
+Exponential smoothing,2011-05-16,2011-06-13,4,211015.19,186826.56,earlier
+Ridge regression (10),2011-05-16,2011-05-23,1,150654.12,159664.11,earlier
+Ridge regression (10),2011-05-16,2011-05-30,2,103648.99,115396.53,earlier
+Ridge regression (10),2011-05-16,2011-06-06,3,200397.81,214793.27,earlier
+Ridge regression (10),2011-05-16,2011-06-13,4,128711.03,186826.56,earlier
+Last week,2011-05-23,2011-05-30,1,159664.11,115396.53,earlier
+Last week,2011-05-23,2011-06-06,2,159664.11,214793.27,earlier
+Last week,2011-05-23,2011-06-13,3,159664.11,186826.56,earlier
+Last week,2011-05-23,2011-06-20,4,159664.11,127595.62,earlier
+Average of four weeks,2011-05-23,2011-05-30,1,178117.39,115396.53,earlier
+Average of four weeks,2011-05-23,2011-06-06,2,178117.39,214793.27,earlier
+Average of four weeks,2011-05-23,2011-06-13,3,178117.39,186826.56,earlier
+Average of four weeks,2011-05-23,2011-06-20,4,178117.39,127595.62,earlier
+Same week last year,2011-05-23,2011-05-30,1,107157.43,115396.53,earlier
+Same week last year,2011-05-23,2011-06-06,2,211317.5,214793.27,earlier
+Same week last year,2011-05-23,2011-06-13,3,136367.72,186826.56,earlier
+Same week last year,2011-05-23,2011-06-20,4,122628.72,127595.62,earlier
+"Last year, adjusted for growth",2011-05-23,2011-05-30,1,102002.09,115396.53,earlier
+"Last year, adjusted for growth",2011-05-23,2011-06-06,2,201151.02,214793.27,earlier
+"Last year, adjusted for growth",2011-05-23,2011-06-13,3,129807.07,186826.56,earlier
+"Last year, adjusted for growth",2011-05-23,2011-06-20,4,116729.06,127595.62,earlier
+Exponential smoothing,2011-05-23,2011-05-30,1,165447.49,115396.53,earlier
+Exponential smoothing,2011-05-23,2011-06-06,2,165447.48,214793.27,earlier
+Exponential smoothing,2011-05-23,2011-06-13,3,165447.48,186826.56,earlier
+Exponential smoothing,2011-05-23,2011-06-20,4,165447.48,127595.62,earlier
+Ridge regression (10),2011-05-23,2011-05-30,1,103634.38,115396.53,earlier
+Ridge regression (10),2011-05-23,2011-06-06,2,205704.4,214793.27,earlier
+Ridge regression (10),2011-05-23,2011-06-13,3,129573.54,186826.56,earlier
+Ridge regression (10),2011-05-23,2011-06-20,4,116719.38,127595.62,earlier
+Last week,2011-05-30,2011-06-06,1,115396.53,214793.27,earlier
+Last week,2011-05-30,2011-06-13,2,115396.53,186826.56,earlier
+Last week,2011-05-30,2011-06-20,3,115396.53,127595.62,earlier
+Last week,2011-05-30,2011-06-27,4,115396.53,135099.26,earlier
+Average of four weeks,2011-05-30,2011-06-06,1,172710.04,214793.27,earlier
+Average of four weeks,2011-05-30,2011-06-13,2,172710.04,186826.56,earlier
+Average of four weeks,2011-05-30,2011-06-20,3,172710.04,127595.62,earlier
+Average of four weeks,2011-05-30,2011-06-27,4,172710.04,135099.26,earlier
+Same week last year,2011-05-30,2011-06-06,1,211317.5,214793.27,earlier
+Same week last year,2011-05-30,2011-06-13,2,136367.72,186826.56,earlier
+Same week last year,2011-05-30,2011-06-20,3,122628.72,127595.62,earlier
+Same week last year,2011-05-30,2011-06-27,4,178849.96,135099.26,earlier
+"Last year, adjusted for growth",2011-05-30,2011-06-06,1,204797.99,214793.27,earlier
+"Last year, adjusted for growth",2011-05-30,2011-06-13,2,132160.54,186826.56,earlier
+"Last year, adjusted for growth",2011-05-30,2011-06-20,3,118845.41,127595.62,earlier
+"Last year, adjusted for growth",2011-05-30,2011-06-27,4,173332.13,135099.26,earlier
+Exponential smoothing,2011-05-30,2011-06-06,1,117126.19,214793.27,earlier
+Exponential smoothing,2011-05-30,2011-06-13,2,116617.09,186826.56,earlier
+Exponential smoothing,2011-05-30,2011-06-20,3,116110.54,127595.62,earlier
+Exponential smoothing,2011-05-30,2011-06-27,4,115606.52,135099.26,earlier
+Ridge regression (10),2011-05-30,2011-06-06,1,205076.92,214793.27,earlier
+Ridge regression (10),2011-05-30,2011-06-13,2,133418.19,186826.56,earlier
+Ridge regression (10),2011-05-30,2011-06-20,3,117277.44,127595.62,earlier
+Ridge regression (10),2011-05-30,2011-06-27,4,170951.05,135099.26,earlier
+Last week,2011-06-06,2011-06-13,1,214793.27,186826.56,earlier
+Last week,2011-06-06,2011-06-20,2,214793.27,127595.62,earlier
+Last week,2011-06-06,2011-06-27,3,214793.27,135099.26,earlier
+Last week,2011-06-06,2011-07-04,4,214793.27,170290.71,earlier
+Average of four weeks,2011-06-06,2011-06-13,1,175160.11,186826.56,earlier
+Average of four weeks,2011-06-06,2011-06-20,2,175160.11,127595.62,earlier
+Average of four weeks,2011-06-06,2011-06-27,3,175160.11,135099.26,earlier
+Average of four weeks,2011-06-06,2011-07-04,4,175160.11,170290.71,earlier
+Same week last year,2011-06-06,2011-06-13,1,136367.72,186826.56,earlier
+Same week last year,2011-06-06,2011-06-20,2,122628.72,127595.62,earlier
+Same week last year,2011-06-06,2011-06-27,3,178849.96,135099.26,earlier
+Same week last year,2011-06-06,2011-07-04,4,150861.84,170290.71,earlier
+"Last year, adjusted for growth",2011-06-06,2011-06-13,1,132347.94,186826.56,earlier
+"Last year, adjusted for growth",2011-06-06,2011-06-20,2,119013.93,127595.62,earlier
+"Last year, adjusted for growth",2011-06-06,2011-06-27,3,173577.9,135099.26,earlier
+"Last year, adjusted for growth",2011-06-06,2011-07-04,4,146414.81,170290.71,earlier
+Exponential smoothing,2011-06-06,2011-06-13,1,199382.46,186826.56,earlier
+Exponential smoothing,2011-06-06,2011-06-20,2,199382.46,127595.62,earlier
+Exponential smoothing,2011-06-06,2011-06-27,3,199382.46,135099.26,earlier
+Exponential smoothing,2011-06-06,2011-07-04,4,199382.46,170290.71,earlier
+Ridge regression (10),2011-06-06,2011-06-13,1,132797.46,186826.56,earlier
+Ridge regression (10),2011-06-06,2011-06-20,2,120243.03,127595.62,earlier
+Ridge regression (10),2011-06-06,2011-06-27,3,171415.48,135099.26,earlier
+Ridge regression (10),2011-06-06,2011-07-04,4,144742.99,170290.71,earlier
+Last week,2011-06-13,2011-06-20,1,186826.56,127595.62,earlier
+Last week,2011-06-13,2011-06-27,2,186826.56,135099.26,earlier
+Last week,2011-06-13,2011-07-04,3,186826.56,170290.71,earlier
+Last week,2011-06-13,2011-07-11,4,186826.56,132859.88,earlier
+Average of four weeks,2011-06-13,2011-06-20,1,169170.12,127595.62,earlier
+Average of four weeks,2011-06-13,2011-06-27,2,169170.12,135099.26,earlier
+Average of four weeks,2011-06-13,2011-07-04,3,169170.12,170290.71,earlier
+Average of four weeks,2011-06-13,2011-07-11,4,169170.12,132859.88,earlier
+Same week last year,2011-06-13,2011-06-20,1,122628.72,127595.62,earlier
+Same week last year,2011-06-13,2011-06-27,2,178849.96,135099.26,earlier
+Same week last year,2011-06-13,2011-07-04,3,150861.84,170290.71,earlier
+Same week last year,2011-06-13,2011-07-11,4,157091.33,132859.88,earlier
+"Last year, adjusted for growth",2011-06-13,2011-06-20,1,126387.04,127595.62,earlier
+"Last year, adjusted for growth",2011-06-13,2011-06-27,2,184331.35,135099.26,earlier
+"Last year, adjusted for growth",2011-06-13,2011-07-04,3,155485.45,170290.71,earlier
+"Last year, adjusted for growth",2011-06-13,2011-07-11,4,161905.86,132859.88,earlier
+Exponential smoothing,2011-06-13,2011-06-20,1,188883.95,127595.62,earlier
+Exponential smoothing,2011-06-13,2011-06-27,2,188883.95,135099.26,earlier
+Exponential smoothing,2011-06-13,2011-07-04,3,188883.95,170290.71,earlier
+Exponential smoothing,2011-06-13,2011-07-11,4,188883.94,132859.88,earlier
+Ridge regression (10),2011-06-13,2011-06-20,1,121064.85,127595.62,earlier
+Ridge regression (10),2011-06-13,2011-06-27,2,177980.91,135099.26,earlier
+Ridge regression (10),2011-06-13,2011-07-04,3,147678.49,170290.71,earlier
+Ridge regression (10),2011-06-13,2011-07-11,4,152626.15,132859.88,earlier
+Last week,2011-06-20,2011-06-27,1,127595.62,135099.26,earlier
+Last week,2011-06-20,2011-07-04,2,127595.62,170290.71,earlier
+Last week,2011-06-20,2011-07-11,3,127595.62,132859.88,earlier
+Last week,2011-06-20,2011-07-18,4,127595.62,188016.53,earlier
+Average of four weeks,2011-06-20,2011-06-27,1,161153.0,135099.26,earlier
+Average of four weeks,2011-06-20,2011-07-04,2,161153.0,170290.71,earlier
+Average of four weeks,2011-06-20,2011-07-11,3,161153.0,132859.88,earlier
+Average of four weeks,2011-06-20,2011-07-18,4,161153.0,188016.53,earlier
+Same week last year,2011-06-20,2011-06-27,1,178849.96,135099.26,earlier
+Same week last year,2011-06-20,2011-07-04,2,150861.84,170290.71,earlier
+Same week last year,2011-06-20,2011-07-11,3,157091.33,132859.88,earlier
+Same week last year,2011-06-20,2011-07-18,4,144946.49,188016.53,earlier
+"Last year, adjusted for growth",2011-06-20,2011-06-27,1,200457.54,135099.26,earlier
+"Last year, adjusted for growth",2011-06-20,2011-07-04,2,169088.06,170290.71,earlier
+"Last year, adjusted for growth",2011-06-20,2011-07-11,3,176070.16,132859.88,earlier
+"Last year, adjusted for growth",2011-06-20,2011-07-18,4,162458.06,188016.53,earlier
+Exponential smoothing,2011-06-20,2011-06-27,1,139833.61,135099.26,earlier
+Exponential smoothing,2011-06-20,2011-07-04,2,139833.61,170290.71,earlier
+Exponential smoothing,2011-06-20,2011-07-11,3,139833.61,132859.88,earlier
+Exponential smoothing,2011-06-20,2011-07-18,4,139833.6,188016.53,earlier
+Ridge regression (10),2011-06-20,2011-06-27,1,176545.97,135099.26,earlier
+Ridge regression (10),2011-06-20,2011-07-04,2,151014.69,170290.71,earlier
+Ridge regression (10),2011-06-20,2011-07-11,3,153958.19,132859.88,earlier
+Ridge regression (10),2011-06-20,2011-07-18,4,141177.55,188016.53,earlier
+Last week,2011-06-27,2011-07-04,1,135099.26,170290.71,earlier
+Last week,2011-06-27,2011-07-11,2,135099.26,132859.88,earlier
+Last week,2011-06-27,2011-07-18,3,135099.26,188016.53,earlier
+Last week,2011-06-27,2011-07-25,4,135099.26,179131.12,earlier
+Average of four weeks,2011-06-27,2011-07-04,1,166078.68,170290.71,earlier
+Average of four weeks,2011-06-27,2011-07-11,2,166078.68,132859.88,earlier
+Average of four weeks,2011-06-27,2011-07-18,3,166078.68,188016.53,earlier
+Average of four weeks,2011-06-27,2011-07-25,4,166078.68,179131.12,earlier
+Same week last year,2011-06-27,2011-07-04,1,150861.84,170290.71,earlier
+Same week last year,2011-06-27,2011-07-11,2,157091.33,132859.88,earlier
+Same week last year,2011-06-27,2011-07-18,3,144946.49,188016.53,earlier
+Same week last year,2011-06-27,2011-07-25,4,155511.06,179131.12,earlier
+"Last year, adjusted for growth",2011-06-27,2011-07-04,1,166324.63,170290.71,earlier
+"Last year, adjusted for growth",2011-06-27,2011-07-11,2,173192.62,132859.88,earlier
+"Last year, adjusted for growth",2011-06-27,2011-07-18,3,159802.98,188016.53,earlier
+"Last year, adjusted for growth",2011-06-27,2011-07-25,4,171450.38,179131.12,earlier
+Exponential smoothing,2011-06-27,2011-07-04,1,134935.43,170290.71,earlier
+Exponential smoothing,2011-06-27,2011-07-11,2,134506.55,132859.88,earlier
+Exponential smoothing,2011-06-27,2011-07-18,3,134079.82,188016.53,earlier
+Exponential smoothing,2011-06-27,2011-07-25,4,133655.22,179131.12,earlier
+Ridge regression (10),2011-06-27,2011-07-04,1,147535.4,170290.71,earlier
+Ridge regression (10),2011-06-27,2011-07-11,2,155877.4,132859.88,earlier
+Ridge regression (10),2011-06-27,2011-07-18,3,140121.51,188016.53,earlier
+Ridge regression (10),2011-06-27,2011-07-25,4,150543.17,179131.12,earlier
+Last week,2011-07-04,2011-07-11,1,170290.71,132859.88,earlier
+Last week,2011-07-04,2011-07-18,2,170290.71,188016.53,earlier
+Last week,2011-07-04,2011-07-25,3,170290.71,179131.12,earlier
+Last week,2011-07-04,2011-08-01,4,170290.71,168136.53,earlier
+Average of four weeks,2011-07-04,2011-07-11,1,154953.04,132859.88,earlier
+Average of four weeks,2011-07-04,2011-07-18,2,154953.04,188016.53,earlier
+Average of four weeks,2011-07-04,2011-07-25,3,154953.04,179131.12,earlier
+Average of four weeks,2011-07-04,2011-08-01,4,154953.04,168136.53,earlier
+Same week last year,2011-07-04,2011-07-11,1,157091.33,132859.88,earlier
+Same week last year,2011-07-04,2011-07-18,2,144946.49,188016.53,earlier
+Same week last year,2011-07-04,2011-07-25,3,155511.06,179131.12,earlier
+Same week last year,2011-07-04,2011-08-01,4,126227.55,168136.53,earlier
+"Last year, adjusted for growth",2011-07-04,2011-07-11,1,171233.03,132859.88,earlier
+"Last year, adjusted for growth",2011-07-04,2011-07-18,2,157994.88,188016.53,earlier
+"Last year, adjusted for growth",2011-07-04,2011-07-25,3,169510.5,179131.12,earlier
+"Last year, adjusted for growth",2011-07-04,2011-08-01,4,137590.83,168136.53,earlier
+Exponential smoothing,2011-07-04,2011-07-11,1,163215.92,132859.88,earlier
+Exponential smoothing,2011-07-04,2011-07-18,2,163215.91,188016.53,earlier
+Exponential smoothing,2011-07-04,2011-07-25,3,163215.91,179131.12,earlier
+Exponential smoothing,2011-07-04,2011-08-01,4,163215.91,168136.53,earlier
+Ridge regression (10),2011-07-04,2011-07-11,1,154450.41,132859.88,earlier
+Ridge regression (10),2011-07-04,2011-07-18,2,144003.72,188016.53,earlier
+Ridge regression (10),2011-07-04,2011-07-25,3,151853.23,179131.12,earlier
+Ridge regression (10),2011-07-04,2011-08-01,4,122558.57,168136.53,earlier
+Last week,2011-07-11,2011-07-18,1,132859.88,188016.53,earlier
+Last week,2011-07-11,2011-07-25,2,132859.88,179131.12,earlier
+Last week,2011-07-11,2011-08-01,3,132859.88,168136.53,earlier
+Last week,2011-07-11,2011-08-08,4,132859.88,169411.18,earlier
+Average of four weeks,2011-07-11,2011-07-18,1,141461.37,188016.53,earlier
+Average of four weeks,2011-07-11,2011-07-25,2,141461.37,179131.12,earlier
+Average of four weeks,2011-07-11,2011-08-01,3,141461.37,168136.53,earlier
+Average of four weeks,2011-07-11,2011-08-08,4,141461.37,169411.18,earlier
+Same week last year,2011-07-11,2011-07-18,1,144946.49,188016.53,earlier
+Same week last year,2011-07-11,2011-07-25,2,155511.06,179131.12,earlier
+Same week last year,2011-07-11,2011-08-01,3,126227.55,168136.53,earlier
+Same week last year,2011-07-11,2011-08-08,4,174053.73,169411.18,earlier
+"Last year, adjusted for growth",2011-07-11,2011-07-18,1,147666.64,188016.53,earlier
+"Last year, adjusted for growth",2011-07-11,2011-07-25,2,158429.47,179131.12,earlier
+"Last year, adjusted for growth",2011-07-11,2011-08-01,3,128596.41,168136.53,earlier
+"Last year, adjusted for growth",2011-07-11,2011-08-08,4,177320.13,169411.18,earlier
+Exponential smoothing,2011-07-11,2011-07-18,1,139780.02,188016.53,earlier
+Exponential smoothing,2011-07-11,2011-07-25,2,139780.02,179131.12,earlier
+Exponential smoothing,2011-07-11,2011-08-01,3,139780.02,168136.53,earlier
+Exponential smoothing,2011-07-11,2011-08-08,4,139780.01,169411.18,earlier
+Ridge regression (10),2011-07-11,2011-07-18,1,142342.44,188016.53,earlier
+Ridge regression (10),2011-07-11,2011-07-25,2,153532.66,179131.12,earlier
+Ridge regression (10),2011-07-11,2011-08-01,3,122041.1,168136.53,earlier
+Ridge regression (10),2011-07-11,2011-08-08,4,169043.34,169411.18,earlier
+Last week,2011-07-18,2011-07-25,1,188016.53,179131.12,earlier
+Last week,2011-07-18,2011-08-01,2,188016.53,168136.53,earlier
+Last week,2011-07-18,2011-08-08,3,188016.53,169411.18,earlier
+Last week,2011-07-18,2011-08-15,4,188016.53,173591.92,earlier
+Average of four weeks,2011-07-18,2011-07-25,1,156566.6,179131.12,earlier
+Average of four weeks,2011-07-18,2011-08-01,2,156566.6,168136.53,earlier
+Average of four weeks,2011-07-18,2011-08-08,3,156566.6,169411.18,earlier
+Average of four weeks,2011-07-18,2011-08-15,4,156566.6,173591.92,earlier
+Same week last year,2011-07-18,2011-07-25,1,155511.06,179131.12,earlier
+Same week last year,2011-07-18,2011-08-01,2,126227.55,168136.53,earlier
+Same week last year,2011-07-18,2011-08-08,3,174053.73,169411.18,earlier
+Same week last year,2011-07-18,2011-08-15,4,167192.09,173591.92,earlier
+"Last year, adjusted for growth",2011-07-18,2011-07-25,1,163440.47,179131.12,earlier
+"Last year, adjusted for growth",2011-07-18,2011-08-01,2,132663.81,168136.53,earlier
+"Last year, adjusted for growth",2011-07-18,2011-08-08,3,182928.61,169411.18,earlier
+"Last year, adjusted for growth",2011-07-18,2011-08-15,4,175717.1,173591.92,earlier
+Exponential smoothing,2011-07-18,2011-07-25,1,175512.53,179131.12,earlier
+Exponential smoothing,2011-07-18,2011-08-01,2,175512.53,168136.53,earlier
+Exponential smoothing,2011-07-18,2011-08-08,3,175512.53,169411.18,earlier
+Exponential smoothing,2011-07-18,2011-08-15,4,175512.53,173591.92,earlier
+Ridge regression (10),2011-07-18,2011-07-25,1,153656.38,179131.12,earlier
+Ridge regression (10),2011-07-18,2011-08-01,2,125594.06,168136.53,earlier
+Ridge regression (10),2011-07-18,2011-08-08,3,170824.75,169411.18,earlier
+Ridge regression (10),2011-07-18,2011-08-15,4,163331.73,173591.92,earlier
+Last week,2011-07-25,2011-08-01,1,179131.12,168136.53,earlier
+Last week,2011-07-25,2011-08-08,2,179131.12,169411.18,earlier
+Last week,2011-07-25,2011-08-15,3,179131.12,173591.92,earlier
+Last week,2011-07-25,2011-08-22,4,179131.12,161376.98,earlier
+Average of four weeks,2011-07-25,2011-08-01,1,167574.56,168136.53,earlier
+Average of four weeks,2011-07-25,2011-08-08,2,167574.56,169411.18,earlier
+Average of four weeks,2011-07-25,2011-08-15,3,167574.56,173591.92,earlier
+Average of four weeks,2011-07-25,2011-08-22,4,167574.56,161376.98,earlier
+Same week last year,2011-07-25,2011-08-01,1,126227.55,168136.53,earlier
+Same week last year,2011-07-25,2011-08-08,2,174053.73,169411.18,earlier
+Same week last year,2011-07-25,2011-08-15,3,167192.09,173591.92,earlier
+Same week last year,2011-07-25,2011-08-22,4,144711.22,161376.98,earlier
+"Last year, adjusted for growth",2011-07-25,2011-08-01,1,133960.18,168136.53,earlier
+"Last year, adjusted for growth",2011-07-25,2011-08-08,2,184716.17,169411.18,earlier
+"Last year, adjusted for growth",2011-07-25,2011-08-15,3,177434.19,173591.92,earlier
+"Last year, adjusted for growth",2011-07-25,2011-08-22,4,153576.15,161376.98,earlier
+Exponential smoothing,2011-07-25,2011-08-01,1,178233.38,168136.53,earlier
+Exponential smoothing,2011-07-25,2011-08-08,2,178233.38,169411.18,earlier
+Exponential smoothing,2011-07-25,2011-08-15,3,178233.38,173591.92,earlier
+Exponential smoothing,2011-07-25,2011-08-22,4,178233.38,161376.98,earlier
+Ridge regression (10),2011-07-25,2011-08-01,1,125118.69,168136.53,earlier
+Ridge regression (10),2011-07-25,2011-08-08,2,174275.53,169411.18,earlier
+Ridge regression (10),2011-07-25,2011-08-15,3,164898.42,173591.92,earlier
+Ridge regression (10),2011-07-25,2011-08-22,4,142006.14,161376.98,earlier
+Last week,2011-08-01,2011-08-08,1,168136.53,169411.18,earlier
+Last week,2011-08-01,2011-08-15,2,168136.53,173591.92,earlier
+Last week,2011-08-01,2011-08-22,3,168136.53,161376.98,earlier
+Last week,2011-08-01,2011-08-29,4,168136.53,146784.66,earlier
+Average of four weeks,2011-08-01,2011-08-08,1,167036.02,169411.18,earlier
+Average of four weeks,2011-08-01,2011-08-15,2,167036.02,173591.92,earlier
+Average of four weeks,2011-08-01,2011-08-22,3,167036.02,161376.98,earlier
+Average of four weeks,2011-08-01,2011-08-29,4,167036.02,146784.66,earlier
+Same week last year,2011-08-01,2011-08-08,1,174053.73,169411.18,earlier
+Same week last year,2011-08-01,2011-08-15,2,167192.09,173591.92,earlier
+Same week last year,2011-08-01,2011-08-22,3,144711.22,161376.98,earlier
+Same week last year,2011-08-01,2011-08-29,4,140094.95,146784.66,earlier
+"Last year, adjusted for growth",2011-08-01,2011-08-08,1,191195.32,169411.18,earlier
+"Last year, adjusted for growth",2011-08-01,2011-08-15,2,183657.92,173591.92,earlier
+"Last year, adjusted for growth",2011-08-01,2011-08-22,3,158963.03,161376.98,earlier
+"Last year, adjusted for growth",2011-08-01,2011-08-29,4,153892.13,146784.66,earlier
+Exponential smoothing,2011-08-01,2011-08-08,1,170772.73,169411.18,earlier
+Exponential smoothing,2011-08-01,2011-08-15,2,170772.73,173591.92,earlier
+Exponential smoothing,2011-08-01,2011-08-22,3,170772.73,161376.98,earlier
+Exponential smoothing,2011-08-01,2011-08-29,4,170772.73,146784.66,earlier
+Ridge regression (10),2011-08-01,2011-08-08,1,173977.85,169411.18,earlier
+Ridge regression (10),2011-08-01,2011-08-15,2,169105.42,173591.92,earlier
+Ridge regression (10),2011-08-01,2011-08-22,3,144303.09,161376.98,earlier
+Ridge regression (10),2011-08-01,2011-08-29,4,138697.58,146784.66,earlier
+Last week,2011-08-08,2011-08-15,1,169411.18,173591.92,earlier
+Last week,2011-08-08,2011-08-22,2,169411.18,161376.98,earlier
+Last week,2011-08-08,2011-08-29,3,169411.18,146784.66,earlier
+Last week,2011-08-08,2011-09-05,4,169411.18,187953.93,earlier
+Average of four weeks,2011-08-08,2011-08-15,1,176173.84,173591.92,earlier
+Average of four weeks,2011-08-08,2011-08-22,2,176173.84,161376.98,earlier
+Average of four weeks,2011-08-08,2011-08-29,3,176173.84,146784.66,earlier
+Average of four weeks,2011-08-08,2011-09-05,4,176173.84,187953.93,earlier
+Same week last year,2011-08-08,2011-08-15,1,167192.09,173591.92,earlier
+Same week last year,2011-08-08,2011-08-22,2,144711.22,161376.98,earlier
+Same week last year,2011-08-08,2011-08-29,3,140094.95,146784.66,earlier
+Same week last year,2011-08-08,2011-09-05,4,130207.6,187953.93,earlier
+"Last year, adjusted for growth",2011-08-08,2011-08-15,1,175532.58,173591.92,earlier
+"Last year, adjusted for growth",2011-08-08,2011-08-22,2,151930.23,161376.98,earlier
+"Last year, adjusted for growth",2011-08-08,2011-08-29,3,147083.68,146784.66,earlier
+"Last year, adjusted for growth",2011-08-08,2011-09-05,4,136703.09,187953.93,earlier
+Exponential smoothing,2011-08-08,2011-08-15,1,169645.98,173591.92,earlier
+Exponential smoothing,2011-08-08,2011-08-22,2,169645.98,161376.98,earlier
+Exponential smoothing,2011-08-08,2011-08-29,3,169645.98,146784.66,earlier
+Exponential smoothing,2011-08-08,2011-09-05,4,169645.98,187953.93,earlier
+Ridge regression (10),2011-08-08,2011-08-15,1,167018.92,173591.92,earlier
+Ridge regression (10),2011-08-08,2011-08-22,2,146186.36,161376.98,earlier
+Ridge regression (10),2011-08-08,2011-08-29,3,139140.53,146784.66,earlier
+Ridge regression (10),2011-08-08,2011-09-05,4,129041.63,187953.93,earlier
+Last week,2011-09-05,2011-09-12,1,187953.93,224312.8,test
+Last week,2011-09-05,2011-09-19,2,187953.93,329191.14,test
+Last week,2011-09-05,2011-09-26,3,187953.93,206864.25,test
+Last week,2011-09-05,2011-10-03,4,187953.93,311850.76,test
+Average of four weeks,2011-09-05,2011-09-12,1,167426.87,224312.8,test
+Average of four weeks,2011-09-05,2011-09-19,2,167426.87,329191.14,test
+Average of four weeks,2011-09-05,2011-09-26,3,167426.87,206864.25,test
+Average of four weeks,2011-09-05,2011-10-03,4,167426.87,311850.76,test
+Same week last year,2011-09-05,2011-09-12,1,163183.06,224312.8,test
+Same week last year,2011-09-05,2011-09-19,2,240184.77,329191.14,test
+Same week last year,2011-09-05,2011-09-26,3,307302.62,206864.25,test
+Same week last year,2011-09-05,2011-10-03,4,258062.78,311850.76,test
+"Last year, adjusted for growth",2011-09-05,2011-09-12,1,189594.04,224312.8,test
+"Last year, adjusted for growth",2011-09-05,2011-09-19,2,279058.38,329191.14,test
+"Last year, adjusted for growth",2011-09-05,2011-09-26,3,357039.18,206864.25,test
+"Last year, adjusted for growth",2011-09-05,2011-10-03,4,299829.93,311850.76,test
+Exponential smoothing,2011-09-05,2011-09-12,1,177928.15,224312.8,test
+Exponential smoothing,2011-09-05,2011-09-19,2,177928.15,329191.14,test
+Exponential smoothing,2011-09-05,2011-09-26,3,177928.15,206864.25,test
+Exponential smoothing,2011-09-05,2011-10-03,4,177928.15,311850.76,test
+Ridge regression (10),2011-09-05,2011-09-12,1,165502.99,224312.8,test
+Ridge regression (10),2011-09-05,2011-09-19,2,246942.61,329191.14,test
+Ridge regression (10),2011-09-05,2011-09-26,3,312582.99,206864.25,test
+Ridge regression (10),2011-09-05,2011-10-03,4,260076.66,311850.76,test
+Last week,2011-09-12,2011-09-19,1,224312.8,329191.14,test
+Last week,2011-09-12,2011-09-26,2,224312.8,206864.25,test
+Last week,2011-09-12,2011-10-03,3,224312.8,311850.76,test
+Last week,2011-09-12,2011-10-10,4,224312.8,222007.21,test
+Average of four weeks,2011-09-12,2011-09-19,1,180107.09,329191.14,test
+Average of four weeks,2011-09-12,2011-09-26,2,180107.09,206864.25,test
+Average of four weeks,2011-09-12,2011-10-03,3,180107.09,311850.76,test
+Average of four weeks,2011-09-12,2011-10-10,4,180107.09,222007.21,test
+Same week last year,2011-09-12,2011-09-19,1,240184.77,329191.14,test
+Same week last year,2011-09-12,2011-09-26,2,307302.62,206864.25,test
+Same week last year,2011-09-12,2011-10-03,3,258062.78,311850.76,test
+Same week last year,2011-09-12,2011-10-10,4,309136.61,222007.21,test
+"Last year, adjusted for growth",2011-09-12,2011-09-19,1,282079.36,329191.14,test
+"Last year, adjusted for growth",2011-09-12,2011-09-26,2,360904.34,206864.25,test
+"Last year, adjusted for growth",2011-09-12,2011-10-03,3,303075.77,311850.76,test
+"Last year, adjusted for growth",2011-09-12,2011-10-10,4,363058.23,222007.21,test
+Exponential smoothing,2011-09-12,2011-09-19,1,213416.44,329191.14,test
+Exponential smoothing,2011-09-12,2011-09-26,2,213416.44,206864.25,test
+Exponential smoothing,2011-09-12,2011-10-03,3,213416.44,311850.76,test
+Exponential smoothing,2011-09-12,2011-10-10,4,213416.44,222007.21,test
+Ridge regression (10),2011-09-12,2011-09-19,1,246128.49,329191.14,test
+Ridge regression (10),2011-09-12,2011-09-26,2,319018.11,206864.25,test
+Ridge regression (10),2011-09-12,2011-10-03,3,265272.54,311850.76,test
+Ridge regression (10),2011-09-12,2011-10-10,4,314551.79,222007.21,test
+Last week,2011-09-19,2011-09-26,1,329191.14,206864.25,test
+Last week,2011-09-19,2011-10-03,2,329191.14,311850.76,test
+Last week,2011-09-19,2011-10-10,3,329191.14,222007.21,test
+Last week,2011-09-19,2011-10-17,4,329191.14,265044.28,test
+Average of four weeks,2011-09-19,2011-09-26,1,222060.63,206864.25,test
+Average of four weeks,2011-09-19,2011-10-03,2,222060.63,311850.76,test
+Average of four weeks,2011-09-19,2011-10-10,3,222060.63,222007.21,test
+Average of four weeks,2011-09-19,2011-10-17,4,222060.63,265044.28,test
+Same week last year,2011-09-19,2011-09-26,1,307302.62,206864.25,test
+Same week last year,2011-09-19,2011-10-03,2,258062.78,311850.76,test
+Same week last year,2011-09-19,2011-10-10,3,309136.61,222007.21,test
+Same week last year,2011-09-19,2011-10-17,4,241941.37,265044.28,test
+"Last year, adjusted for growth",2011-09-19,2011-09-26,1,373001.14,206864.25,test
+"Last year, adjusted for growth",2011-09-19,2011-10-03,2,313234.27,311850.76,test
+"Last year, adjusted for growth",2011-09-19,2011-10-10,3,375227.22,222007.21,test
+"Last year, adjusted for growth",2011-09-19,2011-10-17,4,293666.25,265044.28,test
+Exponential smoothing,2011-09-19,2011-09-26,1,318002.79,206864.25,test
+Exponential smoothing,2011-09-19,2011-10-03,2,318002.76,311850.76,test
+Exponential smoothing,2011-09-19,2011-10-10,3,318002.73,222007.21,test
+Exponential smoothing,2011-09-19,2011-10-17,4,318002.71,265044.28,test
+Ridge regression (10),2011-09-19,2011-09-26,1,318310.95,206864.25,test
+Ridge regression (10),2011-09-19,2011-10-03,2,270987.66,311850.76,test
+Ridge regression (10),2011-09-19,2011-10-10,3,321057.7,222007.21,test
+Ridge regression (10),2011-09-19,2011-10-17,4,248643.83,265044.28,test
+Last week,2011-09-26,2011-10-03,1,206864.25,311850.76,test
+Last week,2011-09-26,2011-10-10,2,206864.25,222007.21,test
+Last week,2011-09-26,2011-10-17,3,206864.25,265044.28,test
+Last week,2011-09-26,2011-10-24,4,206864.25,243566.29,test
+Average of four weeks,2011-09-26,2011-10-03,1,237080.53,311850.76,test
+Average of four weeks,2011-09-26,2011-10-10,2,237080.53,222007.21,test
+Average of four weeks,2011-09-26,2011-10-17,3,237080.53,265044.28,test
+Average of four weeks,2011-09-26,2011-10-24,4,237080.53,243566.29,test
+Same week last year,2011-09-26,2011-10-03,1,258062.78,311850.76,test
+Same week last year,2011-09-26,2011-10-10,2,309136.61,222007.21,test
+Same week last year,2011-09-26,2011-10-17,3,241941.37,265044.28,test
+Same week last year,2011-09-26,2011-10-24,4,213139.34,243566.29,test
+"Last year, adjusted for growth",2011-09-26,2011-10-03,1,281382.22,311850.76,test
+"Last year, adjusted for growth",2011-09-26,2011-10-10,2,337071.25,222007.21,test
+"Last year, adjusted for growth",2011-09-26,2011-10-17,3,263804.02,265044.28,test
+"Last year, adjusted for growth",2011-09-26,2011-10-24,4,232399.34,243566.29,test
+Exponential smoothing,2011-09-26,2011-10-03,1,232299.28,311850.76,test
+Exponential smoothing,2011-09-26,2011-10-10,2,232299.28,222007.21,test
+Exponential smoothing,2011-09-26,2011-10-17,3,232299.28,265044.28,test
+Exponential smoothing,2011-09-26,2011-10-24,4,232299.28,243566.29,test
+Ridge regression (10),2011-09-26,2011-10-03,1,262855.45,311850.76,test
+Ridge regression (10),2011-09-26,2011-10-10,2,318841.54,222007.21,test
+Ridge regression (10),2011-09-26,2011-10-17,3,245833.49,265044.28,test
+Ridge regression (10),2011-09-26,2011-10-24,4,217026.15,243566.29,test
+Last week,2011-10-03,2011-10-10,1,311850.76,222007.21,test
+Last week,2011-10-03,2011-10-17,2,311850.76,265044.28,test
+Last week,2011-10-03,2011-10-24,3,311850.76,243566.29,test
+Last week,2011-10-03,2011-10-31,4,311850.76,294002.54,test
+Average of four weeks,2011-10-03,2011-10-10,1,268054.74,222007.21,test
+Average of four weeks,2011-10-03,2011-10-17,2,268054.74,265044.28,test
+Average of four weeks,2011-10-03,2011-10-24,3,268054.74,243566.29,test
+Average of four weeks,2011-10-03,2011-10-31,4,268054.74,294002.54,test
+Same week last year,2011-10-03,2011-10-10,1,309136.61,222007.21,test
+Same week last year,2011-10-03,2011-10-17,2,241941.37,265044.28,test
+Same week last year,2011-10-03,2011-10-24,3,213139.34,243566.29,test
+Same week last year,2011-10-03,2011-10-31,4,283422.84,294002.54,test
+"Last year, adjusted for growth",2011-10-03,2011-10-10,1,347204.63,222007.21,test
+"Last year, adjusted for growth",2011-10-03,2011-10-17,2,271734.77,265044.28,test
+"Last year, adjusted for growth",2011-10-03,2011-10-24,3,239385.97,243566.29,test
+"Last year, adjusted for growth",2011-10-03,2011-10-31,4,318324.39,294002.54,test
+Exponential smoothing,2011-10-03,2011-10-10,1,286352.71,222007.21,test
+Exponential smoothing,2011-10-03,2011-10-17,2,286874.21,265044.28,test
+Exponential smoothing,2011-10-03,2011-10-24,3,287393.1,243566.29,test
+Exponential smoothing,2011-10-03,2011-10-31,4,287909.4,294002.54,test
+Ridge regression (10),2011-10-03,2011-10-10,1,316806.35,222007.21,test
+Ridge regression (10),2011-10-03,2011-10-17,2,250395.13,265044.28,test
+Ridge regression (10),2011-10-03,2011-10-24,3,218178.77,243566.29,test
+Ridge regression (10),2011-10-03,2011-10-31,4,289194.27,294002.54,test
+Last week,2011-10-10,2011-10-17,1,222007.21,265044.28,test
+Last week,2011-10-10,2011-10-24,2,222007.21,243566.29,test
+Last week,2011-10-10,2011-10-31,3,222007.21,294002.54,test
+Last week,2011-10-10,2011-11-07,4,222007.21,358755.37,test
+Average of four weeks,2011-10-10,2011-10-17,1,267478.34,265044.28,test
+Average of four weeks,2011-10-10,2011-10-24,2,267478.34,243566.29,test
+Average of four weeks,2011-10-10,2011-10-31,3,267478.34,294002.54,test
+Average of four weeks,2011-10-10,2011-11-07,4,267478.34,358755.37,test
+Same week last year,2011-10-10,2011-10-17,1,241941.37,265044.28,test
+Same week last year,2011-10-10,2011-10-24,2,213139.34,243566.29,test
+Same week last year,2011-10-10,2011-10-31,3,283422.84,294002.54,test
+Same week last year,2011-10-10,2011-11-07,4,370140.12,358755.37,test
+"Last year, adjusted for growth",2011-10-10,2011-10-17,1,255869.76,265044.28,test
+"Last year, adjusted for growth",2011-10-10,2011-10-24,2,225409.62,243566.29,test
+"Last year, adjusted for growth",2011-10-10,2011-10-31,3,299739.29,294002.54,test
+"Last year, adjusted for growth",2011-10-10,2011-11-07,4,391448.83,358755.37,test
+Exponential smoothing,2011-10-10,2011-10-17,1,245554.88,265044.28,test
+Exponential smoothing,2011-10-10,2011-10-24,2,245820.35,243566.29,test
+Exponential smoothing,2011-10-10,2011-10-31,3,246084.49,294002.54,test
+Exponential smoothing,2011-10-10,2011-11-07,4,246347.31,358755.37,test
+Ridge regression (10),2011-10-10,2011-10-17,1,246445.31,265044.28,test
+Ridge regression (10),2011-10-10,2011-10-24,2,217755.18,243566.29,test
+Ridge regression (10),2011-10-10,2011-10-31,3,286527.64,294002.54,test
+Ridge regression (10),2011-10-10,2011-11-07,4,375022.47,358755.37,test
+Last week,2011-10-17,2011-10-24,1,265044.28,243566.29,test
+Last week,2011-10-17,2011-10-31,2,265044.28,294002.54,test
+Last week,2011-10-17,2011-11-07,3,265044.28,358755.37,test
+Last week,2011-10-17,2011-11-14,4,265044.28,374736.15,test
+Average of four weeks,2011-10-17,2011-10-24,1,251441.62,243566.29,test
+Average of four weeks,2011-10-17,2011-10-31,2,251441.62,294002.54,test
+Average of four weeks,2011-10-17,2011-11-07,3,251441.62,358755.37,test
+Average of four weeks,2011-10-17,2011-11-14,4,251441.62,374736.15,test
+Same week last year,2011-10-17,2011-10-24,1,213139.34,243566.29,test
+Same week last year,2011-10-17,2011-10-31,2,283422.84,294002.54,test
+Same week last year,2011-10-17,2011-11-07,3,370140.12,358755.37,test
+Same week last year,2011-10-17,2011-11-14,4,347810.43,374736.15,test
+"Last year, adjusted for growth",2011-10-17,2011-10-24,1,225509.6,243566.29,test
+"Last year, adjusted for growth",2011-10-17,2011-10-31,2,299872.24,294002.54,test
+"Last year, adjusted for growth",2011-10-17,2011-11-07,3,391622.45,358755.37,test
+"Last year, adjusted for growth",2011-10-17,2011-11-14,4,367996.78,374736.15,test
+Exponential smoothing,2011-10-17,2011-10-24,1,257244.4,243566.29,test
+Exponential smoothing,2011-10-17,2011-10-31,2,257244.4,294002.54,test
+Exponential smoothing,2011-10-17,2011-11-07,3,257244.4,358755.37,test
+Exponential smoothing,2011-10-17,2011-11-14,4,257244.4,374736.15,test
+Ridge regression (10),2011-10-17,2011-10-24,1,217459.34,243566.29,test
+Ridge regression (10),2011-10-17,2011-10-31,2,290410.02,294002.54,test
+Ridge regression (10),2011-10-17,2011-11-07,3,375071.16,358755.37,test
+Ridge regression (10),2011-10-17,2011-11-14,4,352092.95,374736.15,test
+Last week,2011-10-24,2011-10-31,1,243566.29,294002.54,test
+Last week,2011-10-24,2011-11-07,2,243566.29,358755.37,test
+Last week,2011-10-24,2011-11-14,3,243566.29,374736.15,test
+Last week,2011-10-24,2011-11-21,4,243566.29,303690.32,test
+Average of four weeks,2011-10-24,2011-10-31,1,260617.14,294002.54,test
+Average of four weeks,2011-10-24,2011-11-07,2,260617.14,358755.37,test
+Average of four weeks,2011-10-24,2011-11-14,3,260617.14,374736.15,test
+Average of four weeks,2011-10-24,2011-11-21,4,260617.14,303690.32,test
+Same week last year,2011-10-24,2011-10-31,1,283422.84,294002.54,test
+Same week last year,2011-10-24,2011-11-07,2,370140.12,358755.37,test
+Same week last year,2011-10-24,2011-11-14,3,347810.43,374736.15,test
+Same week last year,2011-10-24,2011-11-21,4,297517.18,303690.32,test
+"Last year, adjusted for growth",2011-10-24,2011-10-31,1,302838.24,294002.54,test
+"Last year, adjusted for growth",2011-10-24,2011-11-07,2,395495.95,358755.37,test
+"Last year, adjusted for growth",2011-10-24,2011-11-14,3,371636.6,374736.15,test
+"Last year, adjusted for growth",2011-10-24,2011-11-21,4,317898.09,303690.32,test
+Exponential smoothing,2011-10-24,2011-10-31,1,249401.52,294002.54,test
+Exponential smoothing,2011-10-24,2011-11-07,2,249688.85,358755.37,test
+Exponential smoothing,2011-10-24,2011-11-14,3,249974.74,374736.15,test
+Exponential smoothing,2011-10-24,2011-11-21,4,250259.21,303690.32,test
+Ridge regression (10),2011-10-24,2011-10-31,1,289394.79,294002.54,test
+Ridge regression (10),2011-10-24,2011-11-07,2,380617.39,358755.37,test
+Ridge regression (10),2011-10-24,2011-11-14,3,353511.42,374736.15,test
+Ridge regression (10),2011-10-24,2011-11-21,4,301940.72,303690.32,test
+Last week,2011-10-31,2011-11-07,1,294002.54,358755.37,test
+Last week,2011-10-31,2011-11-14,2,294002.54,374736.15,test
+Last week,2011-10-31,2011-11-21,3,294002.54,303690.32,test
+Last week,2011-10-31,2011-11-28,4,294002.54,310353.86,test
+Average of four weeks,2011-10-31,2011-11-07,1,256155.08,358755.37,test
+Average of four weeks,2011-10-31,2011-11-14,2,256155.08,374736.15,test
+Average of four weeks,2011-10-31,2011-11-21,3,256155.08,303690.32,test
+Average of four weeks,2011-10-31,2011-11-28,4,256155.08,310353.86,test
+Same week last year,2011-10-31,2011-11-07,1,370140.12,358755.37,test
+Same week last year,2011-10-31,2011-11-14,2,347810.43,374736.15,test
+Same week last year,2011-10-31,2011-11-21,3,297517.18,303690.32,test
+Same week last year,2011-10-31,2011-11-28,4,318284.23,310353.86,test
+"Last year, adjusted for growth",2011-10-31,2011-11-07,1,384911.02,358755.37,test
+"Last year, adjusted for growth",2011-10-31,2011-11-14,2,361690.24,374736.15,test
+"Last year, adjusted for growth",2011-10-31,2011-11-21,3,309389.97,303690.32,test
+"Last year, adjusted for growth",2011-10-31,2011-11-28,4,330985.76,310353.86,test
+Exponential smoothing,2011-10-31,2011-11-07,1,275292.36,358755.37,test
+Exponential smoothing,2011-10-31,2011-11-14,2,275292.36,374736.15,test
+Exponential smoothing,2011-10-31,2011-11-21,3,275292.36,303690.32,test
+Exponential smoothing,2011-10-31,2011-11-28,4,275292.36,310353.86,test
+Ridge regression (10),2011-10-31,2011-11-07,1,378468.95,358755.37,test
+Ridge regression (10),2011-10-31,2011-11-14,2,357117.47,374736.15,test
+Ridge regression (10),2011-10-31,2011-11-21,3,302271.73,303690.32,test
+Ridge regression (10),2011-10-31,2011-11-28,4,323276.89,310353.86,test

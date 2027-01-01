@@ -1,0 +1,209 @@
+version: 2
+models:
+  - name: stg_invoice_line
+    description: Every original line with a tidy stock code
+    columns:
+      - name: line_key
+        data_tests:
+          - unique
+          - not_null
+      - name: status
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['overlap_copy', 'accounting_adjustment', 'cancellation', 'stock_adjustment', 'zero_price', 'sale']
+      - name: item_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['merchandise', 'charge', 'uncertain']
+  - name: dim_date
+    description: One calendar day
+    columns:
+      - name: date_day
+        data_tests:
+          - unique
+          - not_null
+      - name: is_complete_month
+        description: Whether the data covers the whole month
+        data_tests:
+          - not_null
+  - name: dim_product
+    description: One stock code
+    columns:
+      - name: stock_code
+        data_tests:
+          - unique
+          - not_null
+      - name: description
+        description: The description used on most priced lines
+        data_tests:
+          - not_null
+      - name: item_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['merchandise', 'charge', 'uncertain']
+  - name: dim_customer
+    description: One customer ID, or “unknown”
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+      - name: is_known
+        data_tests:
+          - not_null
+  - name: dim_country
+    description: One country as written in the data
+    columns:
+      - name: country
+        data_tests:
+          - unique
+          - not_null
+  - name: fct_transaction_line
+    description: One accepted line with its signed quantity and value
+    columns:
+      - name: line_key
+        data_tests:
+          - unique
+          - not_null
+      - name: invoice
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('fct_invoice')
+                field: invoice
+      - name: invoice_date
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_day
+      - name: stock_code
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_product')
+                field: stock_code
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_id
+      - name: country
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_country')
+                field: country
+      - name: transaction_class
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['accounting_adjustment', 'cancellation', 'stock_adjustment', 'zero_price', 'sale']
+      - name: line_value
+        description: Quantity × unit price, in pounds
+        data_tests:
+          - not_null
+  - name: fct_invoice
+    description: One invoice number
+    columns:
+      - name: invoice
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_id
+      - name: invoice_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['normal', 'cancellation', 'accounting']
+  - name: mart_sales_daily
+    description: Merchandise sales by day and country
+    columns:
+      - name: date_day
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_day
+      - name: gross_sales
+        data_tests:
+          - not_null
+      - name: returns
+        data_tests:
+          - not_null
+  - name: mart_sales_monthly
+    description: Merchandise sales by month
+    columns:
+      - name: month_start
+        data_tests:
+          - unique
+          - not_null
+      - name: is_complete_month
+        data_tests:
+          - not_null
+  - name: mart_product_performance
+    description: Merchandise sales by product
+    columns:
+      - name: stock_code
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_product')
+                field: stock_code
+  - name: mart_country_performance
+    description: Merchandise sales by country
+    columns:
+      - name: country
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_country')
+                field: country
+  - name: mart_customer_rfm
+    description: Recency, frequency and value of each known customer
+    columns:
+      - name: customer_id
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_id
+      - name: segment
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['Loyal and recent', 'New or one-time, recent', 'Recent', 'Loyal but lapsing', 'Lapsed', 'In between']
+  - name: mart_customer_cohort
+    description: Customers by month of first purchase and later month
+    columns:
+      - name: retention_rate
+        data_tests:
+          - not_null
+  - name: mart_line_reconciliation
+    description: Where every original line went
+    columns:
+      - name: used_for
+        data_tests:
+          - not_null

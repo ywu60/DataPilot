@@ -1,0 +1,51 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  app:  # standard library only, and no language model
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest]
+        python: ["3.11", "3.12", "3.13"]
+        include:
+          - os: macos-latest
+            python: "3.12"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -s tests
+        env:
+          PYTHONPATH: src
+      - run: python scripts/run_fixture.py
+
+  analytics:  # a real PostgreSQL with small test data; the full workbook is not downloaded
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: analytics/requirements.lock
+      - run: |
+          python -m venv .venv
+          .venv/bin/pip install -r analytics/requirements.lock
+      - run: sh infra/setup.sh
+      - run: .venv/bin/python -m pytest analytics/tests
+        env:
+          REQUIRE_DATABASE: "1"

@@ -1,0 +1,15 @@
+figure,value,query
+"Gross sales, whole period",19700954.44,"SELECT round(sum(line_value), 2) FROM mart.fct_transaction_line WHERE is_gross_sale"
+"Returns, whole period",-719656.34,"SELECT round(sum(line_value), 2) FROM mart.fct_transaction_line WHERE is_return"
+"Net sales, whole period",18981298.10,"SELECT round(sum(line_value), 2) FROM mart.fct_transaction_line WHERE is_gross_sale OR is_return"
+"Sales invoices, whole period",39516,SELECT count(DISTINCT invoice) FROM mart.fct_transaction_line WHERE is_gross_sale
+"Net sales, Dec 2009 - Nov 2010",9188589.22,"SELECT round(sum(line_value), 2) FROM mart.fct_transaction_line WHERE (is_gross_sale OR is_return) AND invoice_date < '2010-12-01'"
+"Net sales, Dec 2010 - Nov 2011",9351342.37,"SELECT round(sum(line_value), 2) FROM mart.fct_transaction_line WHERE (is_gross_sale OR is_return) AND invoice_date BETWEEN '2010-12-01' AND '2011-11-30'"
+"Gross sales, November 2011",1457745.53,"SELECT round(sum(line_value), 2) FROM mart.fct_transaction_line WHERE is_gross_sale AND date_trunc('month', invoice_date) = '2011-11-01'"
+"Active customers, November 2011",1660,"SELECT count(DISTINCT customer_id) FROM mart.fct_transaction_line WHERE is_gross_sale AND customer_id <> 'unknown' AND date_trunc('month', invoice_date) = '2011-11-01'"
+"Net sales, Germany",375132.18,"SELECT round(sum(line_value), 2) FROM mart.fct_transaction_line WHERE (is_gross_sale OR is_return) AND country = 'Germany'"
+"Sales invoices, France",598,SELECT count(DISTINCT invoice) FROM mart.fct_transaction_line WHERE is_gross_sale AND country = 'France'
+"Net units, product 23843",0,SELECT sum(quantity) FROM mart.fct_transaction_line WHERE (is_gross_sale OR is_return) AND stock_code = '23843'
+"Net sales, product 85123A",252122.83,"SELECT round(sum(line_value), 2) FROM mart.fct_transaction_line WHERE (is_gross_sale OR is_return) AND stock_code = '85123A'"
+Known customers with a purchase,5852,SELECT count(DISTINCT customer_id) FROM mart.fct_transaction_line WHERE is_gross_sale AND customer_id <> 'unknown'
+Customers with two or more orders,4234,SELECT count(*) FROM (SELECT customer_id FROM mart.fct_transaction_line WHERE is_gross_sale AND customer_id <> 'unknown' GROUP BY 1 HAVING count(DISTINCT invoice) >= 2) c

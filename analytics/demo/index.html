@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DataPilot — Retail Analytics</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="layout" id="dashboard"><aside class="side"><button class="brand" id="brandHome" style="background:none;border:0;text-align:left;padding:0" aria-label="Go to overview"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>DataPilot<span class="brand-period">.</span></button><div class="nav-label">Analytics</div><nav class="nav" id="nav" aria-label="Dashboard views"><button data-view="overview" aria-current="page"><span class="key">◫</span>Overview</button><button data-view="products"><span class="key">▥</span>Products</button><button data-view="customers"><span class="key">◉</span>Customers</button><button data-view="forecast"><span class="key">⌁</span>Forecasting</button><div class="nav-label nav-group">Project evidence</div><button data-view="reports"><span class="key">▤</span>BI reports</button><button data-view="assistant"><span class="key">✦</span>AI assistant</button><button data-view="method"><span class="key">◎</span>Methodology</button></nav><div class="side-bottom"><strong>Read-only portfolio preview</strong>Online Retail II<br>Dec 2009 – Dec 2011<br>Source: UCI · CC BY 4.0</div></aside>
+<main class="main"><header class="top"><span><strong>Retail analytics</strong> / <span id="crumb">Overview</span></span><div class="top-end"><span class="status"><span class="dot"></span>Dec 2009 – Dec 2011</span><button class="theme-toggle" id="themeButton" aria-pressed="false">☾ Dark mode</button></div></header>
+<section class="view" id="overview"><div class="heading"><div><h1>Sales overview</h1><p class="sub">Online Retail II · Historical retail transactions</p></div><div class="controls"><label>Country<select id="country"><option value="">All countries</option></select></label><label>Period<select id="period"><option value="">All dates</option><option value="complete">Complete months</option><option value="first">Dec 2009 – Nov 2010</option><option value="second">Dec 2010 – Nov 2011</option></select></label><button id="resetFilters" class="theme-toggle reset-filters">Reset</button></div></div>
+<div class="metrics overview-metrics" aria-live="polite"><div class="metric"><label>Net sales</label><div class="val" id="net">{{net}}</div><small>Gross sales plus returns</small></div><div class="metric"><label>Gross sales</label><div class="val" id="gross">{{gross}}</div><small>Before returns / cancellations</small></div><div class="metric"><label>Sales invoices</label><div class="val" id="orders">{{invoices}}</div><small>Normal merchandise invoices</small></div><div class="metric"><label>Average order value</label><div class="val" id="aov">{{order_value}}</div><small>Gross sales ÷ sales invoices</small></div><div class="metric"><label>Return value rate</label><div class="val" id="returnRate">{{return_rate}}</div><small>Returns / gross sales</small></div></div>
+<div class="grid2"><article class="panel"><div class="chart-head"><div><h2>Monthly net sales</h2><div class="small" id="chartScope">All countries · all dates</div></div><span class="small">GBP</span></div><canvas id="salesChart" class="canvas" role="img" aria-label="Monthly net sales line chart"></canvas><details><summary class="small">View chart values</summary><div id="monthTable" class="tablewrap"></div></details></article><article class="panel"><div class="chart-head"><div><h2>Net sales by country</h2><p class="small">Top six by net sales</p></div></div><div class="bars" id="countryBars"></div><p class="small" id="returnNote" style="margin-top:18px"></p></article></div>
+<div class="results-heading"><h2>Key findings</h2><span class="small">Full-dataset case study · not changed by the filters</span></div>
+<div class="result-grid">
+<article class="result-panel"><span class="result-label">Sales growth · full years</span><strong>+{{growth}}%</strong><p>Known customers spent {{known_less}} less despite overall net sales growth.</p><button class="link-btn" data-go="method">View analysis <span aria-hidden="true">→</span></button></article>
+<article class="result-panel"><span class="result-label">Customer concentration</span><strong>{{loyal_sales}}%</strong><p>of known-customer net sales came from {{loyal_customers}}% of known customers.</p><button class="link-btn" data-go="customers">Explore customers <span aria-hidden="true">→</span></button></article>
+<article class="result-panel"><span class="result-label">Forecast error reduction</span><strong>{{better}}%</strong><p>Lower mean absolute error for the seasonal baseline versus last week.</p><button class="link-btn" data-go="forecast">View forecast <span aria-hidden="true">→</span></button></article>
+</div>
+<div class="validation-strip"><div><strong>{{lines}}</strong><span>Source lines</span></div><div><strong>{{rules}}</strong><span>Data quality checks</span></div><div><strong>{{compared}}</strong><span>Reconciled values</span></div><div><strong>{{bi}}</strong><span>BI checks (each)</span></div><button class="link-btn" data-go="reports">BI reports <span aria-hidden="true">→</span></button></div>
+</section>
+<section class="view" id="products" hidden><div class="heading"><div><p class="eyebrow">Merchandise analysis</p><h1>Product performance</h1><p class="sub">Whole-period data across all countries. Product extracts do not have country grain.</p></div></div><div class="callout"><div><strong>Two cancelled orders distort returns.</strong><p>{{two_largest}}% of return/cancellation value came from two cancelled orders. Gross-unit rankings include products that were almost entirely cancelled.</p></div></div><article class="panel"><div class="flexhead"><div><h2>Product rankings</h2><p class="small">Order by gross units or net units; compare returned/cancelled quantities.</p></div><label class="small">Rank by <select id="prodSort"><option value="gross">Gross units</option><option value="net">Net units</option></select></label></div><div class="tablewrap" id="productTable"></div></article></section>
+<section class="view" id="customers" hidden><div class="heading"><div><p class="eyebrow">Customer intelligence</p><h1>Customer behavior</h1><p class="sub">All countries, whole period. Customer metrics exclude unknown IDs.</p></div></div><div class="metrics"><div class="metric"><label>Known customers</label><div class="val">{{customers}}</div><small>At least one purchase</small></div><div class="metric"><label>Repeat purchasers</label><div class="val">{{repeat}}</div><small>{{repeat_rate}} of known customers</small></div><div class="metric"><label>Lapsing customers</label><div class="val">{{lapsing}}</div><small>Previously active customers</small></div><div class="metric"><label>Sales from loyal group</label><div class="val">{{loyal_sales}}%</div><small>{{loyal_customers}}% of known customers</small></div></div><div class="grid2"><article class="panel"><h2>Customer segments</h2><p class="small">Net sales by RFM segment · known customers</p><div class="bars" id="segBars"></div></article><article class="panel"><h2>Cohort retention</h2><p class="small">Weighted retention after first purchase, excluding initial cohort</p><div class="bars" id="retBars"></div></article></div><article class="panel"><h2>Active customers by month</h2><p class="small">Distinct within month. Do not sum months into a unique customer count.</p><canvas class="canvas" id="customerChart" role="img" aria-label="Monthly active customers chart"></canvas></article></section>
+<section class="view" id="forecast" hidden><div class="heading"><div><p class="eyebrow">Predictive analytics</p><h1>Forecast evaluation</h1><p class="sub">{{weeks}} held-out weeks in autumn 2011 · four-week-ahead weekly gross sales.</p></div></div><div class="metrics"><div class="metric"><label>Methods compared</label><div class="val">{{methods}}</div><small>Rolling-origin evaluation</small></div><div class="metric"><label>Seasonal baseline MAE</label><div class="val">{{chosen_error}}</div><small>Selected on earlier weeks</small></div><div class="metric"><label>Last-week baseline MAE</label><div class="val">{{last_week_error}}</div><small>Persistence benchmark</small></div><div class="metric"><label>Error reduction</label><div class="val">{{better}}%</div><small>Against last week</small></div></div><div class="grid2"><article class="panel"><h2>Held-out mean absolute error</h2><p class="small">Lower is better · GBP</p><div class="bars" id="forecastBars"></div></article><article class="panel"><h2>Why use the seasonal baseline?</h2><p>It performed best on the earlier selection period and was straightforward to explain. Ridge regression was slightly better on the held-out period ({{ridge_error}} MAE).</p><p>That small difference does not necessarily justify switching methods based on a single autumn. Forecast uncertainty remains important.</p><div class="aside-note">This is a historical backtest, not a live forecast. The dataset contains only two years.</div></article></div><article class="panel"><h2>Actual vs. seasonal forecast</h2><p class="small">{{displayed}} displayed test forecasts at exactly four weeks ahead; MAE comparison uses all evaluated predictions, including overlapping horizons.</p><canvas class="canvas" id="forecastChart" role="img" aria-label="Actual and forecast gross sales line chart"></canvas><div class="badge-row"><span>Actual (indigo)</span><span>Seasonal forecast (cyan)</span></div></article></section>
+<section class="view" id="reports" hidden><div class="heading"><div><p class="eyebrow">Business intelligence</p><h1>Reports & dashboards</h1><p class="sub">The finished workbooks, tested in Tableau and Excel. Click images to enlarge.</p></div></div><div class="gallery"><figure class="panel"><h2>Tableau · sales overview</h2><p class="small">Three business dashboards plus reconciliation; embedded extracts.</p><img data-image src="images/tableau-overview.png" alt="Actual Tableau sales overview dashboard"><figcaption><span class="small">{{bi}} selected metrics matched</span><a class="btn primary" href="files/DataPilot_Retail_Analytics.twbx" download>Download TWBX</a></figcaption></figure><figure class="panel"><h2>Excel · pivot report</h2><p class="small">Three native pivot tables, chart, slicer and formulas.</p><img data-image src="images/excel-pivot-sales.png" alt="Actual Excel sales pivots and slicer"><figcaption><span class="small">{{bi}} selected metrics matched</span><a class="btn primary" href="files/retail_report_final.xlsx" download>Download XLSX</a></figcaption></figure><figure class="panel"><h2>Tableau · products and countries</h2><img data-image src="images/tableau-products.png" alt="Actual products and countries Tableau dashboard"></figure><figure class="panel"><h2>Tableau · customers and data quality</h2><img data-image src="images/tableau-customers.png" alt="Actual customer and data quality Tableau dashboard"></figure></div><p class="aside-note">Both files were opened, filtered, saved and opened again, and neither they nor their tables have changed since the check on {{checked_on}}. They are a snapshot, not live reports. You need Excel or Tableau to use them.</p></section>
+<section class="view" id="assistant" hidden><div class="heading"><div><p class="eyebrow">Query-backed analytics</p><h1>AI assistant</h1><p class="sub">Replay saved evaluated answers from the local Qwen assistant. No live model runs here.</p></div></div><div class="metrics"><div class="metric"><label>Evaluation questions</label><div class="val">{{questions}}</div><small>Developer-authored cases</small></div><div class="metric"><label>Answerable correct</label><div class="val">{{right}}</div><small>{{right_pct}}% in fixed suite</small></div><div class="metric"><label>Unanswerable not answered</label><div class="val">{{declined}}</div><small>{{refused}} refused, {{clarified}} clarified</small></div><div class="metric"><label>Median response time</label><div class="val">{{seconds}}s</div><small>Recorded local benchmark</small></div></div><div class="grid2"><article class="panel"><h2>Saved questions</h2><p class="small">Choose a recorded Online Retail II example.</p><div id="questions" style="margin-top:12px"></div></article><article class="panel"><div class="chip" style="display:inline-block">Saved benchmark replay</div><div class="answers" id="answer" aria-live="polite"></div><p class="aside-note">The local assistant uses gross sales before returns, and a separate data model. This offline preview replays actual saved answers and does not execute SQL or query Qwen. The questions were asked on {{asked_on}}. All examples shown here were answered correctly; {{wrong}} of the {{answerable}} answerable questions were not. The developers wrote the questions, so other questions can turn out worse.</p></article></div></section>
+<section class="view" id="method" hidden><div class="heading"><div><p class="eyebrow">Engineering & reproducibility</p><h1>How DataPilot works</h1><p class="sub">A traceable analytical workflow, from raw transaction data to business reporting.</p></div></div><article class="panel"><h2>Core analysis pipeline</h2><div class="architecture"><div class="node"><b>01 · Source</b>Online Retail II<br>{{lines}} raw lines</div><div class="node"><b>02 · Python ETL</b>{{rule_count}} data-quality rules; classify every line</div><div class="node"><b>03 · PostgreSQL / dbt</b>{{dimensions}} dimensions, {{facts}} facts, {{marts}} marts; {{dbt_tests}} data tests</div><div class="node"><b>04 · Analysis & BI</b>{{sql}} SQL queries, notebooks, Excel, Tableau, forecasts</div></div><p class="small">Separate local AI path: Qwen planning → validated read-only SQLite queries → evidence-backed answer.</p><div class="badge-row"><span>Python</span><span>SQL</span><span>PostgreSQL</span><span>dbt</span><span>Excel</span><span>Tableau</span><span>Docker</span></div></article><div class="grid2" style="margin-top:16px"><article class="panel"><h2>Business recommendations</h2><h3>Investigate missing customer IDs</h3><p class="small">Growth of {{growth_value}} between two complete years was entirely driven by transactions with unknown customer IDs.</p><h3>Prioritize repeat customers</h3><p class="small">The loyal group accounts for {{loyal_sales}}% of known-customer net sales. Investigate the {{lapsing}} lapsing customers.</p><h3>Rank products net of cancellations</h3><p class="small">Two large cancelled orders distorted top sellers and return rates.</p></article><article class="panel"><h2>Validation and limitations</h2><p>{{rules}} ingestion rules, {{compared}} reconciled values with zero differences, {{app_tests}} recorded application tests, {{bi}} Excel and Tableau reference metrics. Results saved on {{made_on}}.</p><p class="small">Historical data from one retailer; no profit data. Around {{no_id}}% of gross sales lack customer IDs. Returns include cancellations. Forecast evaluation covers one autumn and AI evaluation uses a fixed developer-authored suite.</p><p><a href="https://doi.org/10.24432/C5CG6D" target="_blank" rel="noopener noreferrer">Original dataset and attribution ↗</a></p></article></div></section>
+<footer class="footer"><span>DataPilot · Retail analytics portfolio · Data: Online Retail II, Daqing Chen / UCI, CC BY 4.0</span><span>Read-only · No server or live AI required</span></footer>
+</main></div><div class="tooltip" id="chartTooltip" hidden></div><dialog id="modal"><button class="btn" id="closeModal">Close ×</button><div><img id="modalImg" alt="Enlarged dashboard screenshot"></div></dialog>
+<!-- Embedded font licenses (unmodified open-source Inter and Manrope):
+inter:
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+manrope:
+Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+—————————————————————————————-
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+—————————————————————————————-
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting — in part or in whole — any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>

@@ -1,0 +1,22 @@
+name: retail
+version: "1.0"
+profile: retail
+model-paths: [models]
+macro-paths: [macros]
+test-paths: [tests]
+flags:
+  send_anonymous_usage_stats: false
+
+on-run-end:
+  - grant usage on schema mart to datapilot_reader
+
+models:
+  retail:
+    staging:
+      +schema: staging
+      +materialized: view
+    marts:
+      +schema: mart
+      +materialized: table
+      +grants:
+        select: [datapilot_reader]

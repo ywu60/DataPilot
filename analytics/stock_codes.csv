@@ -1,0 +1,27 @@
+stock_code,item_type,meaning
+POST,charge,Postage
+DOT,charge,Postage of the Dotcom shop
+C2,charge,Carriage
+C3,charge,Carriage
+M,charge,Manual entry without a product
+D,charge,Discount
+S,charge,Samples
+B,charge,Bad debt
+BANK CHARGES,charge,Bank charges
+AMAZONFEE,charge,Amazon fee
+CRUK,charge,Commission for a charity
+ADJUST,charge,Manual adjustment
+ADJUST2,charge,Manual adjustment
+GIFT,charge,Gift voucher
+GIFT_0001_10,charge,Gift voucher
+GIFT_0001_20,charge,Gift voucher
+GIFT_0001_30,charge,Gift voucher
+GIFT_0001_40,charge,Gift voucher
+GIFT_0001_50,charge,Gift voucher
+GIFT_0001_60,charge,Gift voucher
+GIFT_0001_70,charge,Gift voucher
+GIFT_0001_80,charge,Gift voucher
+GIFT_0001_90,charge,Gift voucher
+TEST001,charge,Test entry
+TEST002,charge,Test entry
+PADS,uncertain,Cushion pads at a price of 0.001

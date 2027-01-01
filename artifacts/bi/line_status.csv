@@ -1,0 +1,15 @@
+used_for,status,item_type,lines,line_value
+gross sales,sale,merchandise,1015071,19700954.44
+"kept, but not in the sales figures",accounting_adjustment,charge,6,-147614.08
+"kept, but not in the sales figures",cancellation,charge,1191,-745610.72
+"kept, but not in the sales figures",cancellation,uncertain,1,-36.60
+"kept, but not in the sales figures",sale,charge,4565,821725.40
+"kept, but not in the sales figures",sale,uncertain,17,0.02
+"kept, but not in the sales figures",stock_adjustment,charge,2,0.00
+"kept, but not in the sales figures",stock_adjustment,merchandise,3391,0.00
+"kept, but not in the sales figures",zero_price,charge,49,0.00
+"kept, but not in the sales figures",zero_price,merchandise,2581,0.00
+"kept, but not in the sales figures",zero_price,uncertain,1,0.00
+left out: repeated days,overlap_copy,charge,100,-24875.06
+left out: repeated days,overlap_copy,merchandise,22423,402363.51
+returns,cancellation,merchandise,17973,-719656.34

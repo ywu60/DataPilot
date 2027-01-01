@@ -1,0 +1,13 @@
+# No secrets here. `python -m analytics.warehouse` sets these variables from infra/.env.
+retail:
+  target: local
+  outputs:
+    local:
+      type: postgres
+      host: 127.0.0.1
+      port: "{{ env_var('POSTGRES_PORT', '5433') | int }}"
+      dbname: "{{ env_var('POSTGRES_DB', 'datapilot') }}"
+      user: "{{ env_var('POSTGRES_USER', 'datapilot_etl') }}"
+      password: "{{ env_var('POSTGRES_PASSWORD') }}"
+      schema: mart
+      threads: 4

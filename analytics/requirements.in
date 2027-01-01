@@ -1,0 +1,15 @@
+# Packages for the analytics part only. The DataPilot app itself needs none.
+# Pinned versions: requirements.lock
+dbt-core
+dbt-postgres
+jupyterlab
+matplotlib
+numpy
+openpyxl
+pandas
+psycopg[binary]
+pytest
+scipy
+seaborn
+statsmodels
+tableauhyperapi==0.0.27579  # newer versions have no file for the Mac

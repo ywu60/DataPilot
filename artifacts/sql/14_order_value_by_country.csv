@@ -1,0 +1,8 @@
+country,sales_invoices,average_order_value,median_order_value,ninetieth_percentile
+Netherlands,216,2545.25,657.08,8445.50
+EIRE,581,1073.66,694.66,1588.75
+Spain,144,679.29,364.37,1569.94
+France,598,520.55,360.07,966.79
+Germany,753,509.76,360.30,1017.12
+United Kingdom,36184,465.85,296.76,848.79
+Belgium,143,398.69,301.56,790.43

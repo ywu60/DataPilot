@@ -4,9 +4,9 @@
 
 **From 1.07 million transaction lines to validated business insights.** DataPilot is a portfolio project that combines an automated Python/SQL data pipeline, a PostgreSQL warehouse, interactive business intelligence, statistical analysis and forecasting. It also includes a locally hosted AI assistant with query-backed answers.
 
-**[Interactive dashboard](docs/demo/index.html)** · **[Read the business case study](docs/CASE_STUDY.md)** · **[Technical results](docs/FINAL_RESULTS.md)**
+**[Interactive dashboard](https://ywu60.github.io/DataPilot/demo/)** · **[Read the business case study](docs/CASE_STUDY.md)** · **[Technical results](docs/FINAL_RESULTS.md)**
 
-*The dashboard is not online yet. Download the project and open `docs/demo/index.html` in a browser; it needs no installation.*
+*Explore the interactive dashboard directly in your browser. No installation or configuration is required. Download the project and open `docs/demo/index.html` in a browser; it needs no installation.*
 
 `Python` · `SQL` · `PostgreSQL` · `dbt` · `Pandas` · `Excel` · `Tableau` · `Docker`
 

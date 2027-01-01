@@ -2,27 +2,38 @@
 
 ### End-to-end retail data analytics
 
-**From 1.07 million transaction lines to validated business insights.** DataPilot is a portfolio project that combines an automated Python/SQL data pipeline, a PostgreSQL warehouse, interactive business intelligence, statistical analysis and forecasting. It also includes a locally hosted AI assistant with query-backed answers.
+**From 1.07 million transaction lines to validated business insights.** 
+DataPilot is an end-to-end retail analytics system that integrates
+automated data processing, a PostgreSQL data warehouse, interactive
+business intelligence, statistical analysis and sales forecasting.
+It also includes a locally hosted AI assistant for natural-language
+queries backed by validated SQL.
 
 **[Interactive dashboard](https://ywu60.github.io/DataPilot/demo/)** · **[Read the business case study](docs/CASE_STUDY.md)** · **[Technical results](docs/FINAL_RESULTS.md)**
 
-*Explore the interactive dashboard directly in your browser. No installation or configuration is required. Download the project and open `docs/demo/index.html` in a browser; it needs no installation.*
+*Explore the interactive dashboard directly in your browser. No installation or configuration is required.*
 
 `Python` · `SQL` · `PostgreSQL` · `dbt` · `Pandas` · `Excel` · `Tableau` · `Docker`
 
 ![Overview of the dashboard: five key figures, monthly net sales, countries and findings](docs/images/dashboard-overview.png)
 
-*The portfolio dashboard opens directly to analytics results: KPI cards, country and period filters, sales trends, product and customer insights, forecasting, native BI deliverables, and recorded AI examples. The demo is read-only, uses precomputed historical analytics, and requires no sign-in, database or local model. The full Python application and live assistant run locally.*
+*The dashboard provides interactive sales analysis, product performance,
+customer segmentation, forecasting results and business intelligence
+reports. It uses precomputed analytical results, while the full
+application and AI assistant can run locally.*
 
 ## Project at a glance
 
 | 1,067,371 | 16 | 27,543 | 36% |
 |---:|---:|---:|---:|
-| Source transaction lines | Business SQL analyses | Independently reconciled values, zero differences | Lower forecast error (MAE) than repeating the last week |
+| Transaction records processed | SQL-based business analyses | Reconciled values with zero discrepancies | Forecast MAE reduction vs. baseline |
 
 ## Business findings
 
-The analysis uses a public historical dataset from one UK online retailer (December 2009–December 2011). It asks a straightforward question: **what is really driving sales, and what should a retailer investigate?**
+The analysis uses historical transaction data from a UK online retailer
+between December 2009 and December 2011, focusing on sales trends,
+customer purchasing behavior, product performance and opportunities
+for operational improvement.
 
 | Finding | Recommendation |
 |---|---|
@@ -63,9 +74,14 @@ Compared six methods on 12 held-out weeks. The seasonal-naive method selected on
 
 ![The local assistant answers a question about the real data, with a link to its query](docs/images/assistant-answer.png)
 
-The local Qwen model plans queries; deterministic code checks and executes them using read-only access to a separate SQLite analysis dataset. Answers cite their query evidence. The assistant uses gross sales before returns, unlike the net-sales BI reporting.
+The AI assistant translates natural-language questions into structured
+query plans using a locally hosted Qwen model. Queries are validated
+before execution against a read-only SQLite database, and responses
+reference the underlying query results.
 
-On the fixed 53-question evaluation: **37/41 answerable questions were correct**; all 12 unanswerable cases received no answer (2 refusals and 10 clarification requests). 
+On a developer-authored evaluation of 53 questions, the assistant
+correctly answered 37 of 41 answerable questions and appropriately
+withheld answers to all 12 unanswerable questions.
 
 [Evaluation methodology and results](docs/RESULTS.md) · [Architecture details](docs/HOW_IT_WORKS.md)
 
